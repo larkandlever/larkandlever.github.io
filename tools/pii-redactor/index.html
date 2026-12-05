@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Prompt Secret &amp; PII Redactor: Scrub API Keys, JWTs &amp; Emails Locally</title>
+<meta name="description" content="Free offline browser tool to strip API keys, JWTs, AWS credentials, private keys, emails, and IP addresses before pasting logs or code into ChatGPT or Claude.">
+<meta name="google-site-verification" content="JBgYGLFw18FIlZG-OkFaiZWnFIVvpd8NfPE5LRxWTcI">
+<link rel="canonical" href="https://larkandlever.github.io/tools/pii-redactor/">
+<link rel="alternate" hreflang="x-default" href="https://larkandlever.github.io/tools/pii-redactor/">
+<link rel="alternate" hreflang="en" href="https://larkandlever.github.io/tools/pii-redactor/">
+<link rel="alternate" hreflang="es" href="https://larkandlever.github.io/tools/pii-redactor/?lang=es">
+<link rel="alternate" hreflang="pt-BR" href="https://larkandlever.github.io/tools/pii-redactor/?lang=pt-BR">
+<link rel="alternate" hreflang="de" href="https://larkandlever.github.io/tools/pii-redactor/?lang=de">
+<link rel="alternate" hreflang="fr" href="https://larkandlever.github.io/tools/pii-redactor/?lang=fr">
+<link rel="alternate" hreflang="ja" href="https://larkandlever.github.io/tools/pii-redactor/?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://larkandlever.github.io/tools/pii-redactor/?lang=ko">
+<link rel="alternate" hreflang="zh-CN" href="https://larkandlever.github.io/tools/pii-redactor/?lang=zh-CN">
+<link rel="alternate" hreflang="zh-TW" href="https://larkandlever.github.io/tools/pii-redactor/?lang=zh-TW">
+<link rel="alternate" hreflang="vi" href="https://larkandlever.github.io/tools/pii-redactor/?lang=vi">
+<link rel="alternate" type="text/plain" title="Lark &amp; Lever LLM Context" href="https://larkandlever.github.io/llms.txt">
+<link rel="alternate" type="application/rss+xml" title="Lark &amp; Lever Feed" href="https://larkandlever.github.io/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lark &amp; Lever">
+<meta property="og:title" content="AI Prompt Secret &amp; PII Redactor: Scrub API Keys, JWTs &amp; Emails Locally">
+<meta property="og:description" content="Free offline browser tool to strip API keys, JWTs, AWS credentials, private keys, emails, and IP addresses before pasting logs or code into ChatGPT or Claude.">
+<meta property="og:url" content="https://larkandlever.github.io/tools/pii-redactor/">
+<meta property="og:image" content="https://larkandlever.github.io/assets/og-brand-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/logo-180.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Lark AI Prompt Secret & PII Redactor","applicationCategory":"SecurityApplication","operatingSystem":"Any (Web Browser)","url":"https://larkandlever.github.io/tools/pii-redactor/","image":"https://larkandlever.github.io/assets/og-brand-1200x630.png","description":"Free client-side browser utility to scrub API keys, JWTs, .env secrets, emails, phone numbers, IPv4 addresses, and Luhn credit cards before pasting into ChatGPT or Claude.","offers":{"@type":"Offer","name":"Free Web Utility","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://larkandlever.github.io/tools/pii-redactor/"},"publisher":{"@type":"Organization","name":"Lark & Lever","url":"https://larkandlever.github.io"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/"><img src="/assets/brand-logo.svg" alt="Lark &amp; Lever" width="84" height="84">Lark &amp; Lever</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu"><span class="nav-toggle-bars" aria-hidden="true"></span><span>Menu</span></button><nav id="site-nav" class="nav-bar" aria-label="Primary"><details class="nav-dd nav-dd--mega"><summary class="nav-trigger">Products <span class="nav-caret" aria-hidden="true">▾</span></summary><div class="nav-panel nav-mega"><div class="nav-mega-grid"><div class="nav-col"><div class="nav-col-head"><span>Privacy &amp; Security</span><small>Browser extensions</small></div><a class="nav-item" href="/cookie-sweep/"><img class="nav-ico" src="/assets/cookie-sweep-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Cookie Sweep<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Clear tracking cookies on tab close</span></span></a><a class="nav-item" href="/paste-guard/"><img class="nav-ico" src="/assets/paste-guard-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Paste Guard<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Hide passwords, emails &amp; keys in AI chats</span></span></a><a class="nav-item" href="/privacy-possum/"><img class="nav-ico" src="/assets/privacy-possum-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark CleanLinks<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Block trackers &amp; strip URL params</span></span></a><a class="nav-item" href="/pagezap/"><img class="nav-ico" src="/assets/pagezap-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark PageZap<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">1-click overlay &amp; element zapper</span></span></a></div><div class="nav-col"><div class="nav-col-head"><span>Developer &amp; Web</span><small>Browser extensions</small></div><a class="nav-item" href="/markdown-clipper/"><img class="nav-ico" src="/assets/markdown-clipper-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Markdown Clipper<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Clip articles, tables &amp; code to Markdown</span></span></a><a class="nav-item" href="/formpilot-qa/"><img class="nav-ico" src="/assets/formpilot-qa-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark FormPilot QA<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">1-click React/Vue/Angular QA filler</span></span></a></div><div class="nav-col"><div class="nav-col-head"><span>Apps &amp; Kits</span><small>Desktop, PWA &amp; templates</small></div><a class="nav-item" href="/netshield/"><img class="nav-ico" src="/assets/netshield-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark NetShield<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Windows local DNS &amp; DoH shield</span></span></a><a class="nav-item" href="/ambient-focus/"><img class="nav-ico" src="/assets/ambient-focus-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Ambient Focus<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Offline Pomodoro &amp; soundscape PWA</span></span></a><a class="nav-item" href="/dev-vault/"><img class="nav-ico" src="/assets/dev-vault-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Dev Vault<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Obsidian vault, templates &amp; tracker</span></span></a><a class="nav-item" href="/saas-runway-kit/"><img class="nav-ico" src="/assets/saas-runway-kit-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark SaaS Runway Kit<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">5-tab MRR, LTV/CAC &amp; runway model</span></span></a></div></div><div class="nav-panel-foot"><span>10 privacy-first tools &amp; kits</span><a href="/#products">Browse full catalog →</a><a class="nav-preview-pill" href="/sketchup/">3D Design Suite (Early Preview) →</a></div></div></details><details class="nav-dd has-active"><summary class="nav-trigger">Free Tools <span class="nav-caret" aria-hidden="true">▾</span></summary><div class="nav-panel nav-panel--sm"><a class="nav-item" href="/tools/html-to-markdown/"><span class="nav-mono" aria-hidden="true">MD</span><span class="nav-item-body"><span class="nav-item-title">HTML &amp; Rich Text → Markdown</span><span class="nav-item-desc">Convert Google Docs, Word or HTML to GFM</span></span></a><a class="nav-item" href="/tools/pii-redactor/" aria-current="page"><span class="nav-mono" aria-hidden="true">PII</span><span class="nav-item-body"><span class="nav-item-title">AI Prompt Secret &amp; PII Redactor</span><span class="nav-item-desc">Scrub keys, JWTs, emails &amp; IPs locally</span></span></a><a class="nav-item" href="/tools/url-cleaner/"><span class="nav-mono" aria-hidden="true">URL</span><span class="nav-item-body"><span class="nav-item-title">Tracking Link &amp; UTM Cleaner</span><span class="nav-item-desc">Strip fbclid, gclid, utm_* &amp; email tags</span></span></a><a class="nav-item" href="/tools/saas-runway-calculator/"><span class="nav-mono" aria-hidden="true">RW</span><span class="nav-item-body"><span class="nav-item-title">SaaS Runway &amp; Burn Calculator</span><span class="nav-item-desc">Burn Multiple, Default Alive &amp; cash runway</span></span></a><a class="nav-item" href="/ambient-focus/app/"><span class="nav-mono" aria-hidden="true">AF</span><span class="nav-item-body"><span class="nav-item-title">Ambient Focus Web App</span><span class="nav-item-desc">Launch offline Pomodoro &amp; soundscape mixer</span></span></a><div class="nav-panel-foot"><span>100% client-side</span><a href="/#free-tools">All free tools →</a></div></div></details><details class="nav-dd nav-dd--guides"><summary class="nav-trigger">MV3 Guides <span class="nav-caret" aria-hidden="true">▾</span></summary><div class="nav-panel nav-panel--md"><div class="nav-guides-grid"><a class="nav-item nav-item--compact" href="/alternatives/markdownload-alternative/"><span class="nav-item-body"><span class="nav-item-title">MarkDownload Alternative</span><span class="nav-item-desc">MV3 web clipper comparison</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/cookie-autodelete-alternative/"><span class="nav-item-body"><span class="nav-item-title">Cookie AutoDelete Alternative</span><span class="nav-item-desc">Migrate Expressions.json to MV3</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/ai-chat-secret-scrubber-alternative/"><span class="nav-item-body"><span class="nav-item-title">AI Chat Secret Scrubber Alternative</span><span class="nav-item-desc">Local prompt PII &amp; API key redaction</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/privacy-possum-alternative/"><span class="nav-item-body"><span class="nav-item-title">Privacy Possum Alternative</span><span class="nav-item-desc">MV3 tracker &amp; ETag defense</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/clearurls-alternative/"><span class="nav-item-body"><span class="nav-item-title">ClearURLs Alternative</span><span class="nav-item-desc">Strip tracking URLs in MV3</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/fake-filler-alternative/"><span class="nav-item-body"><span class="nav-item-title">Fake Filler Alternative</span><span class="nav-item-desc">React/Vue QA form filler + JSON import</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/behind-the-overlay-alternative/"><span class="nav-item-body"><span class="nav-item-title">Behind The Overlay Alternative</span><span class="nav-item-desc">1-click modal &amp; scroll unlocker in MV3</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/windows-dns-adblocker-alternative/"><span class="nav-item-body"><span class="nav-item-title">Windows DNS Adblocker Alternative</span><span class="nav-item-desc">System-wide local DNS &amp; DoH vs Pi-hole/MV3</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/sketchup-wall-opening-plugins-alternative/"><span class="nav-item-body"><span class="nav-item-title">SketchUp Plugins Alternative</span><span class="nav-item-desc">Metric walls, stairs, UVs &amp; Tags vs $232/yr suites</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/sketchup-uv-texture-alignment-alternative/"><span class="nav-item-body"><span class="nav-item-title">SketchUp UV Align Alternative</span><span class="nav-item-desc">1-click wood grain, plank scale &amp; nested Group UVs</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/sketchup-scene-tag-manager-alternative/"><span class="nav-item-body"><span class="nav-item-title">SketchUp Scene Tags Alternative</span><span class="nav-item-desc">Live Scene × Tag matrix, duplicate audit &amp; JSON snapshots</span></span></a></div><div class="nav-panel-foot"><span>Migration &amp; comparison guides</span><a href="/#guides">View all guides →</a></div></div></details></nav>
+  <div class="hub-lang-wrap"><select id="hub-lang-select" class="hub-lang-select" aria-label="Language"></select></div>
+</div></header>
+<main class="wrap">
+<section class="tool">
+  <h1>AI Prompt Secret &amp; PII Redactor</h1>
+  <p class="lead">Scrub API keys, JWTs, <code>.env</code> secrets, emails, IPv4 addresses, and credit cards before pasting code or logs into ChatGPT, Claude, or Cursor. Runs 100% inside your browser.</p>
+
+  <div class="toolbar">
+    <label><input type="checkbox" id="opt-secrets" checked> API keys, JWTs, .env &amp; PEM secrets</label>
+    <label><input type="checkbox" id="opt-pii" checked> Emails &amp; phones</label>
+    <label><input type="checkbox" id="opt-net" checked> IPv4 addresses</label>
+    <label><input type="checkbox" id="opt-cards" checked> Credit cards (Luhn)</label>
+  </div>
+
+  <div class="panes">
+    <div>
+      <label for="pii-in" class="pane-label">Input: paste logs, .env, config, or prompt text</label>
+      <textarea id="pii-in" spellcheck="false" placeholder="Paste raw logs, stack traces, or .env snippets here…"></textarea>
+      <div class="actions">
+        <button id="pii-clean" type="button">Scrub text</button>
+        <button id="pii-sample" type="button">Load sample log</button>
+        <button id="pii-clear" type="button">Clear</button>
+      </div>
+    </div>
+    <div>
+      <label for="pii-out" class="pane-label">Sanitized output (safe to paste)</label>
+      <textarea id="pii-out" spellcheck="false" readonly></textarea>
+      <div class="actions">
+        <button id="pii-copy" class="primary" type="button">Copy sanitized text</button>
+        <button id="pii-download" type="button">Download .txt</button>
+        <span id="pii-stats" class="muted" aria-live="polite"></span>
+      </div>
+      <div id="pii-post-action" class="post-action" hidden aria-live="polite">
+        <div class="post-action-head">
+          <span id="pii-post-kicker" class="pill">Safe to paste</span>
+          <button type="button" id="pii-post-dismiss" class="post-action-dismiss" aria-label="Dismiss suggestion">×</button>
+        </div>
+        <h3 id="pii-post-title">Auto-hide secrets inside ChatGPT &amp; Claude on Paste</h3>
+        <p id="pii-post-desc">Install Lark Paste Guard (Free, 30-second setup) to mask passwords, API keys, JWTs, emails, and cards automatically the instant you press Ctrl+V. Need custom company regex rules and 1-click session unmask? Unlock Pro for $5 once (30-day money-back guarantee).</p>
+        <div class="post-action-btns">
+          <a class="btn primary" href="https://addons.mozilla.org/en-US/firefox/addon/lark-paste-guard/" rel="noopener">Add to Firefox</a><a class="btn " href="https://microsoftedge.microsoft.com/addons/detail/gkepggnmcacjhbpipkogoljcagdijhhm" rel="noopener">Get it for Edge</a>
+          <a class="btn primary" href="https://larkandlever.gumroad.com/l/paste-guard-pro" rel="noopener">Get Pro: $5 one-time</a>
+          <a id="pii-post-more" class="btn" href="/paste-guard/">Overview &amp; browsers →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="promo">
+  <h2>Want automatic paste protection inside ChatGPT, Claude &amp; Gemini?</h2>
+  <p>Install <a href="/paste-guard/">Lark Paste Guard</a> to mask API keys, JWTs, emails, and phones automatically the instant you hit paste, compare approaches in our <a href="/alternatives/ai-chat-secret-scrubber-alternative/">AI chat secret scrubber guide</a>, or pair with <a href="/markdown-clipper/">Lark Markdown Clipper</a> and <a href="/dev-vault/">Lark Dev Vault ($9)</a>.</p>
+</section>
+
+<section>
+  <h2>What gets detected locally</h2>
+  <ul>
+    <li><strong>Cloud &amp; AI keys:</strong> OpenAI (<code>sk-</code>/<code>sk-proj-</code>), Anthropic (<code>sk-ant-</code>), OpenRouter (<code>sk-or-v1-</code>), Groq (<code>gsk_</code>), HuggingFace (<code>hf_</code>), AWS (<code>AKIA</code>/<code>ASIA</code>), GitHub (<code>ghp_</code>, <code>github_pat_</code>), Stripe, Slack, Google API keys.</li>
+    <li><strong>Tokens &amp; credentials:</strong> JWTs (<code>eyJ...</code>), <code>Authorization: Bearer</code> headers, <code>postgres://</code> / <code>mongodb://</code> connection strings, PEM private keys, and <code>KEY=value</code> secrets.</li>
+    <li><strong>Personal &amp; network identifiers:</strong> email addresses, phone numbers, IPv4 addresses, and Luhn-validated payment cards replaced with deterministic placeholders like <code>[OPENAI_KEY_1]</code>.</li>
+  </ul>
+</section>
+
+<section class="hub-eco-wrap" aria-label="Ecosystem and reviews"><div class="hub-upgrade-bar"><div><h2>Hide passwords, emails &amp; keys right inside ChatGPT &amp; Claude</h2><p>Install Lark Paste Guard in 30 seconds to mask passwords, emails, phone numbers, and API keys automatically on Paste. Free core + $5 one-time Pro.</p></div><div class="hub-eco-btns"><a class="btn primary" href="https://addons.mozilla.org/en-US/firefox/addon/lark-paste-guard/" rel="noopener">Add to Firefox</a><a class="btn " href="https://microsoftedge.microsoft.com/addons/detail/gkepggnmcacjhbpipkogoljcagdijhhm" rel="noopener">Get it for Edge</a><a class="btn primary" href="https://larkandlever.gumroad.com/l/paste-guard-pro" rel="noopener">Get Pro: $5 one-time</a><a class="btn" href="https://larkandlever.gumroad.com/l/engineering-adr-starter" rel="noopener">Free $0 ADR Starter</a><a class="btn" href="/paste-guard/">Learn more →</a></div></div><div class="hub-pair-sec"><h2>Pairs Perfectly With — More from Lark &amp; Lever</h2><div class="hub-pair-grid"><a class="hub-pair-card" href="/markdown-clipper/"><div class="hub-pair-head"><strong>Lark Markdown Clipper</strong><span class="hub-pair-badge">Free + Pro</span></div><p>Clip any web page, table or selection into clean AI-ready Markdown in 1 click.</p></a><a class="hub-pair-card" href="/cookie-sweep/"><div class="hub-pair-head"><strong>Lark Cookie Sweep</strong><span class="hub-pair-badge">Free + Pro</span></div><p>Keep your browser light: clear tracking cookies when tabs close without signing out your open accounts.</p></a><a class="hub-pair-card" href="/privacy-possum/"><div class="hub-pair-head"><strong>Lark CleanLinks</strong><span class="hub-pair-badge">Free + Pro</span></div><p>Strip fbclid/gclid/utm_* tracking params, block trackers &amp; stop ETag supercookies.</p></a></div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+  <span>© 2026 Lark &amp; Lever: Small tools. Real leverage.</span>
+  <span><a href="https://www.youtube.com/channel/UC7HjyVNC0kjAL9OeBEsuv7g" rel="noopener" target="_blank">YouTube</a> · <a href="mailto:addbotaitoday@gmail.com">Contact</a> · <a href="/markdown-clipper/privacy.html">Privacy</a> · <a href="/llms.txt">llms.txt</a></span>
+</div></footer>
+<script src="/assets/hub-i18n.js" defer></script>
+<script src="/assets/nav.js" defer></script>
+<script src="/assets/pii-redactor.js" defer></script>
+</body>
+</html>

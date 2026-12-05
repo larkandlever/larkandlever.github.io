@@ -1,0 +1,786 @@
+# Lark & Lever
+
+> Small tools. Real leverage. Lark & Lever is an independent commercial software studio building single-purpose, 100% local-first browser extensions (Manifest V3 for Chrome, Firefox, and Microsoft Edge), native Windows 10/11 desktop apps, offline PWAs, and engineering/SaaS financial workbooks. Zero accounts, zero cloud telemetry, 10-language local UI, generous free tiers, and transparent one-time Pro upgrades ($5–$12 USD with a 30-day money-back guarantee).
+
+- Canonical Website: https://larkandlever.github.io/
+- Full Single-File Catalog & Documentation: https://larkandlever.github.io/llms-full.txt
+- Last Updated: 2026-12-05
+- Software License & Privacy Model: Proprietary commercial software (All Rights Reserved). 100% client-side/local execution with zero analytics, zero ad trackers, and zero cloud uploads.
+- Supported UI Languages (10 Locales): English (en), Español (es), Português BR (pt-BR), Deutsch (de), Français (fr), 日本語 (ja), 한국어 (ko), 简体中文 (zh-CN), 繁體中文 (zh-TW), Tiếng Việt (vi).
+- Pricing Policy: Free core editions ($0) + optional one-time lifetime Pro upgrades or standalone digital kits priced transparently from $5 to $12 USD. Zero recurring subscriptions across all 10 live products. 30-day money-back guarantee via addbotaitoday@gmail.com.
+
+## Live Commercial Products (10 Products · One-Time Pricing $5–$12 USD)
+
+- [Lark Markdown Clipper](https://larkandlever.github.io/markdown-clipper/) (Browser Extension (Manifest V3) · Chrome, Firefox, Microsoft Edge · **Free + $7 USD one-time Pro**): $0 Free (1-click article, selection, GFM table, code block & link clipping to clean Markdown + YAML front matter). Paid/Pro unlocks: Custom Obsidian & AI prompt templates with YAML-safe variables and 1-click batch export of all open tabs (30-day money-back guarantee). Links: [Hub](https://larkandlever.github.io/markdown-clipper/) · [Chrome Web Store](https://chromewebstore.google.com/detail/lark-markdown-clipper/kibcdkiglhdkmgipdmmhkjpibebbahbc) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lark-markdown-clipper/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dmcpdfkhchaakmfodnghioohmkchjabo) · [Pro Checkout](https://larkandlever.gumroad.com/l/markdown-clipper-pro)
+- [Lark Cookie Sweep](https://larkandlever.github.io/cookie-sweep/) (Browser Extension (Manifest V3) · Chrome, Firefox, Microsoft Edge · **Free + $5 USD one-time Pro**): $0 Free (auto-delete tracking cookies on tab close, Keep Always / Keep Until Restart lists, 1-click Cookie AutoDelete Expressions.json import, Firefox Containers & partitioned cookies). Paid/Pro unlocks: Deep site-storage wipe (localStorage, IndexedDB, Cache, Service Workers), scheduled sweeps, and 100-sweep activity log. Links: [Hub](https://larkandlever.github.io/cookie-sweep/) · [Chrome Web Store](https://chromewebstore.google.com/detail/lark-cookie-sweep-cookie/demoogjiecgahennnhoaidbgoegedfck) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lark-cookie-sweep/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dpipnfhlcnnnmbfhmnfaadkocncknafj) · [Pro Checkout](https://larkandlever.gumroad.com/l/cookie-sweep-pro) · [Demo Video](https://www.youtube.com/watch?v=Y0N0yiyIHj0)
+- [Lark Paste Guard](https://larkandlever.github.io/paste-guard/) (Browser Extension (Manifest V3) · Chrome, Firefox, Microsoft Edge · **Free + $5 USD one-time Pro**): $0 Free (real-time paste masking across 12+ AI chats for 20+ API key types, .env passwords, JWTs, emails, phones, IPv4 & Luhn cards, 1-click Undo, Ask-Before-Pasting & offline scratchpad). Paid/Pro unlocks: Custom company regex rules, safe allowlists, internal AI portal domains, and 1-click Local Session Unmask in volatile RAM. Links: [Hub](https://larkandlever.github.io/paste-guard/) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lark-paste-guard/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gkepggnmcacjhbpipkogoljcagdijhhm) · [Pro Checkout](https://larkandlever.gumroad.com/l/paste-guard-pro)
+- [Lark CleanLinks](https://larkandlever.github.io/privacy-possum/) (Browser Extension (Manifest V3) · Chrome, Firefox, Microsoft Edge · **Free + $5 USD one-time Pro**): $0 Free (strip 33+ URL tracking params like fbclid/gclid/utm_*, block 40+ tracker domains, strip 3rd-party ETag supercookies & deterministic site-scoped Canvas/WebGL/Audio noise). Paid/Pro unlocks: Custom blocked tracker domains & custom URL params, Strict Third-Party Header Mode, and Ephemeral Per-Session Fingerprint Mode. Links: [Hub](https://larkandlever.github.io/privacy-possum/) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lark-privacy-possum/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/bmofbinfobacopmgeccoaohkfhchehll) · [Pro Checkout](https://larkandlever.gumroad.com/l/privacy-possum-pro)
+- [Lark FormPilot QA](https://larkandlever.github.io/formpilot-qa/) (Browser Extension (Manifest V3) · Chrome, Firefox, Microsoft Edge · **Free + $7 USD one-time Pro**): $0 Free (1-click React/Vue/Angular controlled-input form filler, Confirm Password pairing, Undo Fill, +qaNNN emails & free Fake Filler JSON import). Paid/Pro unlocks: Custom Regex/Enum/Template schemas, Multi-Persona QA profiles (EU Unicode, Boundary, B2B), and staging URL Auto-Fill rules. Links: [Hub](https://larkandlever.github.io/formpilot-qa/) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lark-formpilot-qa/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gphhklgfhoiogfinopodmdhaikabaomd) · [Pro Checkout](https://larkandlever.gumroad.com/l/formpilot-qa-pro)
+- [Lark PageZap](https://larkandlever.github.io/pagezap/) (Browser Extension (Manifest V3) · Chrome, Firefox, Microsoft Edge · **Free + $5 USD one-time Pro**): $0 Free (1-click modal/backdrop remover Alt+Shift+X, frozen overflow:hidden scroll unlock, and Point-and-Click Element Zapper Alt+Shift+Z with YouTube safety guardrail). Paid/Pro unlocks: Persistent per-domain CSS hiding rules, Clean Reader Mode (Sepia, Paper, Night Dark), step-by-step Undo, and JSON backup. Links: [Hub](https://larkandlever.github.io/pagezap/) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lark-pagezap/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dclkidiofecpkmaofgdoccbehpagabob) · [Pro Checkout](https://larkandlever.gumroad.com/l/pagezap-pro)
+- [Lark NetShield](https://larkandlever.github.io/netshield/) (Native Windows Desktop App (.NET 8 + WebView2) · Windows 10, Windows 11 · **Free + $9 USD one-time Pro**): $0 Free (local UDP/TCP DNS sinkhole blocking 48,800+ ad/tracker/telemetry domains, Cloudflare & Quad9 DoH, Safe Loopback mode & automatic network restore). Paid/Pro unlocks: Custom RFC 8484 DoH endpoints, Wildcard & Regex domain blocklists, Hourly Protection Schedules, and CSV query audit export. Links: [Hub](https://larkandlever.github.io/netshield/) · [Gumroad](https://larkandlever.gumroad.com/l/netshield-pro)
+- [Lark Ambient Focus](https://larkandlever.github.io/ambient-focus/) (Offline Web PWA + Native Windows Desktop App · Web (Offline PWA), Windows 10, Windows 11 · **Free PWA + $9 USD one-time Windows Pro**): $0 Free Offline PWA (25/5, 50/10, 90/20 Pomodoro presets, procedural Web Audio brown noise, rain & 10 Hz alpha drone, custom local video loops & CSV session logs). Paid/Pro unlocks: Native Windows .exe with System Tray controls, custom focus/break durations, and Gamma 40 Hz focus mode. Links: [Hub](https://larkandlever.github.io/ambient-focus/) · [Gumroad](https://larkandlever.gumroad.com/l/lark-ambient-focus-pro)
+- [Lark Dev Vault](https://larkandlever.github.io/dev-vault/) (Digital Engineering Vault & Workbook Kit · Obsidian (Markdown + YAML), Microsoft Excel, Google Sheets, LibreOffice Calc · **$9 USD one-time**): $0 Free 3-template Engineering ADR Starter sample on Gumroad. Paid/Pro unlocks: Complete Obsidian engineering vault, 12 YAML templates (ADRs, bug logs, postmortems, RFCs), conflict-free Git sync config, 4-tab OpenXML cashflow workbook & 4-page PDF manual. Links: [Hub](https://larkandlever.github.io/dev-vault/) · [Payhip](https://payhip.com/b/DIBUs) · [Gumroad](https://larkandlever.gumroad.com/l/lark-dev-vault)
+- [Lark SaaS Runway Kit](https://larkandlever.github.io/saas-runway-kit/) (Digital Financial Model & Handbook Kit · Microsoft Excel, Google Sheets, LibreOffice Calc (ECMA-376 OpenXML .xlsx + PDF) · **$12 USD one-time**): Macro-free portable spreadsheet kit (no recurring BI subscription). Paid/Pro unlocks: 5-tab SaaS financial workbook (MRR waterfall, Churn, NRR, Blended CAC, Gross-Margin LTV, 24-month cash runway with 3-scenario stress tests), 4-page Founder Handbook PDF & 3 checklists. Links: [Hub](https://larkandlever.github.io/saas-runway-kit/) · [Gumroad](https://larkandlever.gumroad.com/l/lark-saas-runway-kit)
+
+## Free Client-Side Web Tools (4 Zero-Install Browser Utilities)
+
+- [HTML & Rich Text to Markdown Converter](https://larkandlever.github.io/tools/html-to-markdown/) ($0 Free · No Sign-Up · 100% Client-Side): Convert pasted web content, Google Docs, Word documents, or raw HTML into clean GitHub-Flavored Markdown (tables, fenced code blocks, task lists) 100% locally in your browser with zero sign-up. Pairs with [Lark Markdown Clipper](https://larkandlever.github.io/markdown-clipper/).
+- [AI Prompt Secret & PII Redactor](https://larkandlever.github.io/tools/pii-redactor/) ($0 Free · No Sign-Up · 100% Client-Side): Scrub OpenAI/Anthropic/AWS/GitHub API keys, JWTs, .env credentials, database URLs, emails, phone numbers, IPv4 addresses, and Luhn-validated payment cards into deterministic numbered placeholders ([OPENAI_KEY_1], [EMAIL_1]) 100% client-side before pasting into ChatGPT or Claude. Pairs with [Lark Paste Guard](https://larkandlever.github.io/paste-guard/).
+- [Tracking Link & UTM Parameter Cleaner](https://larkandlever.github.io/tools/url-cleaner/) ($0 Free · No Sign-Up · 100% Client-Side): Strip fbclid, gclid, utm_*, msclkid, mc_eid, igshid, and email marketing tags from single or bulk URLs locally while preserving functional query parameters (?id=, ?q=, ?page=). Pairs with [Lark CleanLinks](https://larkandlever.github.io/privacy-possum/).
+- [SaaS Runway, Burn Multiple & Default Alive Calculator](https://larkandlever.github.io/tools/saas-runway-calculator/) ($0 Free · No Sign-Up · 100% Client-Side): Calculate SaaS cash runway, Craft Ventures Burn Multiple, and Paul Graham Default Alive vs. Default Dead status across 120 months locally in your browser with downside stress testing and zero sign-up. Pairs with [Lark SaaS Runway Kit](https://larkandlever.github.io/saas-runway-kit/).
+- [Lark Ambient Focus Offline Web App](https://larkandlever.github.io/ambient-focus/app/) ($0 Free Offline PWA): Browser-cached Pomodoro timer with real-time Web Audio brown noise, rain, and 10 Hz alpha soundscapes.
+- [Engineering ADR Starter Sample](https://larkandlever.gumroad.com/l/engineering-adr-starter) ($0 Free Sample): 3 Markdown + YAML engineering templates from Lark Dev Vault.
+
+## Legacy Unmaintained Extension & Workflow Problem Mapping
+
+| Problem or Unmaintained Legacy Tool | Lark & Lever Replacement | Free Option | One-Time Price (USD) | Guide / Comparison |
+| --- | --- | --- | --- | --- |
+| MarkDownload (legacy MV2) or messy copy-paste of navbars, broken tables, and stripped code into Obsidian, Notion, ChatGPT, and Claude | [Lark Markdown Clipper](https://larkandlever.github.io/markdown-clipper/) | Free tier + [Free Web Tool](https://larkandlever.github.io/tools/html-to-markdown/) | $7 USD once | [Guide](https://larkandlever.github.io/alternatives/markdownload-alternative/) |
+| Cookie AutoDelete (MV2 removed from Chrome Web Store, unupdated since 2022) and leftover ad cookies | [Lark Cookie Sweep](https://larkandlever.github.io/cookie-sweep/) | Free core tier | $5 USD once | [Guide](https://larkandlever.github.io/alternatives/cookie-autodelete-alternative/) |
+| Accidental leaks of API keys, .env secrets, emails, or credit cards into ChatGPT/Claude, or $8-$15/seat/month cloud DLP proxies | [Lark Paste Guard](https://larkandlever.github.io/paste-guard/) | Free tier + [Free Web Tool](https://larkandlever.github.io/tools/pii-redactor/) | $5 USD once | [Guide](https://larkandlever.github.io/alternatives/ai-chat-secret-scrubber-alternative/) |
+| ClearURLs and Privacy Possum (legacy MV2 webRequest extensions deprecated or removed on modern Chrome) | [Lark CleanLinks](https://larkandlever.github.io/privacy-possum/) | Free tier + [Free Web Tool](https://larkandlever.github.io/tools/url-cleaner/) | $5 USD once | [Guide](https://larkandlever.github.io/alternatives/clearurls-alternative/), [Guide](https://larkandlever.github.io/alternatives/privacy-possum-alternative/) |
+| Fake Filler (unupdated since Aug 2024, recurring monthly fee, or failing React/Vue controlled-input validation) | [Lark FormPilot QA](https://larkandlever.github.io/formpilot-qa/) | Free core tier | $7 USD once | [Guide](https://larkandlever.github.io/alternatives/fake-filler-alternative/) |
+| Behind The Overlay & Click to Remove Element (stale since 2023-2024, leaving page body scroll frozen) | [Lark PageZap](https://larkandlever.github.io/pagezap/) | Free core tier | $5 USD once | [Guide](https://larkandlever.github.io/alternatives/behind-the-overlay-alternative/) |
+| Manifest V3 30,000-rule browser adblocker cap, background Windows OS telemetry, or needing dedicated Pi-hole hardware | [Lark NetShield](https://larkandlever.github.io/netshield/) | Free core tier | $9 USD once | [Guide](https://larkandlever.github.io/alternatives/windows-dns-adblocker-alternative/) |
+| Ad-interrupted YouTube focus streams, high-bandwidth audio streaming, and recurring Pomodoro timer subscriptions | [Lark Ambient Focus](https://larkandlever.github.io/ambient-focus/) | [Free Offline PWA](https://larkandlever.github.io/ambient-focus/app/) | $9 USD once | [Overview](https://larkandlever.github.io/ambient-focus/) |
+| Unstructured engineering notes, Obsidian Git workspace merge conflicts, and scattered indie project cashflow tracking | [Lark Dev Vault](https://larkandlever.github.io/dev-vault/) | $0 3-template starter | $9 USD once | [Overview](https://larkandlever.github.io/dev-vault/) |
+| $49+/month SaaS metrics dashboards or fragile macro-locked financial spreadsheets with #DIV/0! errors | [Lark SaaS Runway Kit](https://larkandlever.github.io/saas-runway-kit/) | Free tier + [Free Web Tool](https://larkandlever.github.io/tools/saas-runway-calculator/) | $12 USD once | [Overview](https://larkandlever.github.io/saas-runway-kit/) |
+
+## Migration & Comparison Guides
+
+- [MarkDownload Alternative](https://larkandlever.github.io/alternatives/markdownload-alternative/): MV3 web clipper comparison.
+- [Cookie AutoDelete Alternative](https://larkandlever.github.io/alternatives/cookie-autodelete-alternative/): Migrate Expressions.json to MV3.
+- [AI Chat Secret Scrubber Alternative](https://larkandlever.github.io/alternatives/ai-chat-secret-scrubber-alternative/): Local prompt PII & API key redaction.
+- [Privacy Possum Alternative](https://larkandlever.github.io/alternatives/privacy-possum-alternative/): MV3 tracker & ETag defense.
+- [ClearURLs Alternative](https://larkandlever.github.io/alternatives/clearurls-alternative/): Strip tracking URLs in MV3.
+- [Fake Filler Alternative](https://larkandlever.github.io/alternatives/fake-filler-alternative/): React/Vue QA form filler + JSON import.
+- [Behind The Overlay Alternative](https://larkandlever.github.io/alternatives/behind-the-overlay-alternative/): 1-click modal & scroll unlocker in MV3.
+- [Windows DNS Adblocker Alternative](https://larkandlever.github.io/alternatives/windows-dns-adblocker-alternative/): System-wide local DNS & DoH vs Pi-hole/MV3.
+- [SketchUp Plugins Alternative](https://larkandlever.github.io/alternatives/sketchup-wall-opening-plugins-alternative/): Metric walls, stairs, UVs & Tags vs $232/yr suites.
+- [SketchUp UV Align Alternative](https://larkandlever.github.io/alternatives/sketchup-uv-texture-alignment-alternative/): 1-click wood grain, plank scale & nested Group UVs.
+- [SketchUp Scene Tags Alternative](https://larkandlever.github.io/alternatives/sketchup-scene-tag-manager-alternative/): Live Scene × Tag matrix, duplicate audit & JSON snapshots.
+
+## Transparent One-Time Pricing Table ($5–$12 USD)
+
+| Product | Category | Free Tier | Paid / Pro Price (USD) | Billing Cadence | Refund Policy | Checkout URL |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Lark Markdown Clipper](https://larkandlever.github.io/markdown-clipper/) | Browser Extension (Manifest V3) | $0 Free forever | $7.00 USD | One-time purchase (no subscription) | 30-day money-back guarantee | https://larkandlever.gumroad.com/l/markdown-clipper-pro |
+| [Lark Cookie Sweep](https://larkandlever.github.io/cookie-sweep/) | Browser Extension (Manifest V3) | $0 Free forever | $5.00 USD | One-time purchase (no subscription) | 30-day money-back guarantee | https://larkandlever.gumroad.com/l/cookie-sweep-pro |
+| [Lark Paste Guard](https://larkandlever.github.io/paste-guard/) | Browser Extension (Manifest V3) | $0 Free forever | $5.00 USD | One-time purchase (no subscription) | 30-day money-back guarantee | https://larkandlever.gumroad.com/l/paste-guard-pro |
+| [Lark CleanLinks](https://larkandlever.github.io/privacy-possum/) | Browser Extension (Manifest V3) | $0 Free forever | $5.00 USD | One-time purchase (no subscription) | 30-day money-back guarantee | https://larkandlever.gumroad.com/l/privacy-possum-pro |
+| [Lark FormPilot QA](https://larkandlever.github.io/formpilot-qa/) | Browser Extension (Manifest V3) | $0 Free forever | $7.00 USD | One-time purchase (no subscription) | 30-day money-back guarantee | https://larkandlever.gumroad.com/l/formpilot-qa-pro |
+| [Lark PageZap](https://larkandlever.github.io/pagezap/) | Browser Extension (Manifest V3) | $0 Free forever | $5.00 USD | One-time purchase (no subscription) | 30-day money-back guarantee | https://larkandlever.gumroad.com/l/pagezap-pro |
+| [Lark NetShield](https://larkandlever.github.io/netshield/) | Native Windows Desktop App (.NET 8 + WebView2) | $0 Free forever | $9.00 USD | One-time purchase (no subscription) | 30-day money-back guarantee | https://larkandlever.gumroad.com/l/netshield-pro |
+| [Lark Ambient Focus](https://larkandlever.github.io/ambient-focus/) | Offline Web PWA + Native Windows Desktop App | $0 Free forever | $9.00 USD | One-time purchase (no subscription) | 30-day money-back guarantee | https://larkandlever.gumroad.com/l/lark-ambient-focus-pro |
+| [Lark Dev Vault](https://larkandlever.github.io/dev-vault/) | Digital Engineering Vault & Workbook Kit | $0 3-template starter | $9.00 USD | One-time purchase (no subscription) | 30-day money-back guarantee | https://payhip.com/b/DIBUs |
+| [Lark SaaS Runway Kit](https://larkandlever.github.io/saas-runway-kit/) | Digital Financial Model & Handbook Kit | $0 Free Web Calculator | $12.00 USD | One-time purchase (no subscription) | 30-day money-back guarantee | https://larkandlever.gumroad.com/l/lark-saas-runway-kit |
+
+## Privacy Policies & Official Channels
+
+- [3D Architecture & Design Suite for SketchUp (Early Preview)](https://larkandlever.github.io/sketchup/): Metric-first Ruby 3.2 extensions for SketchUp 2017–2027 — **Lark ArchKit** ($0 Free core + 14-day cardless Pro trial + $9/mo or $90/yr Pro, saving 61.2% vs $232/yr split suites and cross-unlocking UV Align Pro + Scene Tags Pro), **Lark UV Align** ($15 one-time Pro), and **Lark Scene Tags** ($19 one-time Pro). Checkout in Early Preview / Coming Soon pending final in-app SketchUp QA.
+- [Full LLM Reference (llms-full.txt)](https://larkandlever.github.io/llms-full.txt): Single-file technical specifications, Free vs Pro comparison matrices, migration steps, and FAQs for all products and guides.
+- [XML Sitemap](https://larkandlever.github.io/sitemap.xml) · [RSS Feed](https://larkandlever.github.io/feed.xml)
+- Official Storefronts: [Gumroad](https://larkandlever.gumroad.com/) · [Payhip](https://payhip.com/larkandlever) · [Dev.to Guides](https://dev.to/larkandlever) · [YouTube](https://www.youtube.com/channel/UC7HjyVNC0kjAL9OeBEsuv7g)
+- Support & Refund Contact: mailto:addbotaitoday@gmail.com
+
+---
+
+# Detailed Product Specifications, Feature Matrices & FAQs (10 Live Commercial Products)
+
+## Lark Markdown Clipper (Free + $7 USD one-time Pro)
+- URL: https://larkandlever.github.io/markdown-clipper/
+- Category: Browser Extension (Manifest V3)
+- Platforms: Chrome, Firefox, Microsoft Edge
+- Store & Checkout Links: [Hub](https://larkandlever.github.io/markdown-clipper/) · [Chrome Web Store](https://chromewebstore.google.com/detail/lark-markdown-clipper/kibcdkiglhdkmgipdmmhkjpibebbahbc) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lark-markdown-clipper/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dmcpdfkhchaakmfodnghioohmkchjabo) · [Pro Checkout](https://larkandlever.gumroad.com/l/markdown-clipper-pro)
+- Replaces / Solves: MarkDownload (legacy MV2) or messy copy-paste of navbars, broken tables, and stripped code into Obsidian, Notion, ChatGPT, and Claude
+- Summary: Stop pasting navbars, cookie banners, and broken tables into your notes or AI prompts. Clip any article, selection, or table into clean Markdown with YAML front matter in one click.
+
+### Feature & Tier Breakdown
+
+| What you get | Free | Pro ($7 once) |
+| --- | --- | --- |
+| Clip full article as clean Markdown (1 click or `Alt+Shift+M`) | ✓ | ✓ |
+| Clip highlighted selection (`Alt+Shift+S`) or right-click link as `[text](url)` | ✓ | ✓ |
+| GitHub-Flavored tables, language-tagged code blocks & checklists | ✓ | ✓ |
+| Save clean `.md` files + optional YAML front matter (title, URL, author, date) | ✓ | ✓ |
+| Automatic light/dark mode & 10 built-in local UI languages | ✓ | ✓ |
+| Custom Obsidian & AI prompt templates with YAML-safe variables | – | ✓ |
+| Export every open tab in your current window to Markdown in 1 click | – | ✓ |
+
+### Frequently Asked Questions
+- **Q: Does it work on internal docs, paywalled articles, and local pages?**
+  A: Yes. Because conversion happens locally inside your active browser tab rather than on an outside server, anything already rendered on regular web pages clips cleanly. Browser-restricted pages (extension stores, browser settings, built-in PDF viewers) block all extensions by design.
+- **Q: Is it a Manifest V3 replacement for MarkDownload?**
+  A: Yes. It covers your daily page, selection, and link-to-Markdown workflow with YAML front matter, GFM tables, and local.md downloads while running natively on modern Manifest V3 across Chrome, Firefox, and Edge. Read the MarkDownload vs Lark Markdown Clipper comparison.
+- **Q: Why clip to Markdown before pasting into ChatGPT or Claude?**
+  A: Raw web copy-paste carries noisy navigation text and broken table cells that waste context window tokens and confuse AI answers. Clean Markdown keeps headings, pipe tables, and code blocks structured so ChatGPT and Claude read the exact hierarchy right away.
+- **Q: Which browsers and languages are supported?**
+  A: Google Chrome (plus Brave, Arc, Vivaldi, and Opera), Mozilla Firefox, and Microsoft Edge, with a built-in 10-language local interface (English, Español, Português, Deutsch, Français, 日本語, 한국어, 简体中文, 繁體中文, Tiếng Việt).
+- **Q: Is Pro really a one-time $7 payment, and what is the refund policy?**
+  A: Yes. Daily page, selection, table, and file clipping are free forever. Lark Markdown Clipper Pro is a single $7 one-time purchase with zero recurring fees and a 30-day money-back guarantee: reply to your Gumroad receipt or email addbotaitoday@gmail.com within 30 days for a prompt, full refund.
+
+## Lark Cookie Sweep (Free + $5 USD one-time Pro)
+- URL: https://larkandlever.github.io/cookie-sweep/
+- Category: Browser Extension (Manifest V3)
+- Platforms: Chrome, Firefox, Microsoft Edge
+- Store & Checkout Links: [Hub](https://larkandlever.github.io/cookie-sweep/) · [Chrome Web Store](https://chromewebstore.google.com/detail/lark-cookie-sweep-cookie/demoogjiecgahennnhoaidbgoegedfck) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lark-cookie-sweep/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dpipnfhlcnnnmbfhmnfaadkocncknafj) · [Pro Checkout](https://larkandlever.gumroad.com/l/cookie-sweep-pro) · [Demo Video](https://www.youtube.com/watch?v=Y0N0yiyIHj0)
+- Replaces / Solves: Cookie AutoDelete (MV2 removed from Chrome Web Store, unupdated since 2022) and leftover ad cookies
+- Summary: Keep your browser fast and private. Automatically wipe tracking and ad cookies the moment you close a tab while keeping the accounts you actually use signed in.
+
+### Feature & Tier Breakdown
+
+| What you get | Free | Pro ($5 once) |
+| --- | --- | --- |
+| Automatically clear tracking cookies when a site's last tab closes | ✓ | ✓ |
+| Keep trusted logins safe (Keep Always & Keep Until Restart) | ✓ | ✓ |
+| 30-second setup + 1-click Cookie AutoDelete list import & export | ✓ | ✓ |
+| Domain wildcards (`*.domain`), `/regex/` & per-cookie rules | ✓ | ✓ |
+| Protects open tabs across Normal, Private & Firefox Containers + partitioned cookies | ✓ | ✓ |
+| Optional browser-startup cleanup & live toolbar cookie counter | ✓ | ✓ |
+| Wipe hidden site storage too (localStorage, IndexedDB, Cache & Service Workers) | – | ✓ |
+| Automatic scheduled background sweeps & 100-sweep activity log | – | ✓ |
+
+### Frequently Asked Questions
+- **Q: Will installing it log me out of my open accounts right away?**
+  A: No. Auto-clean starts OFF by default. On the welcome screen, you can protect every currently open site in one click or import a Cookie AutoDelete backup before turning automatic cleanup on.
+- **Q: What is the difference between "Keep always" and "Keep until restart"?**
+  A: Keep always preserves your login permanently across browser restarts. Keep until restart keeps you signed in while your browser stays open, even if you close the tab, then clears those cookies the next time you launch your browser.
+- **Q: Is Pro really a one-time $5 payment, and what if it isn't right for me?**
+  A: Yes. You pay $5 once and keep Pro forever with zero monthly or annual fees. Every purchase is covered by a 30-day money-back guarantee: reply to your Gumroad receipt or email addbotaitoday@gmail.com within 30 days for a full refund.
+- **Q: Does it work on Chrome, Brave, Edge, Arc, Vivaldi, and Firefox?**
+  A: Yes. It runs natively on Chrome, Edge, Brave, Arc, Vivaldi, and Firefox, including full isolation for Firefox Multi-Account Containers.
+- **Q: How does it compare to legacy Cookie AutoDelete?**
+  A: Cookie AutoDelete was removed from Chrome during the Manifest V2 shutdown and hasn't been updated since 2022. Lark Cookie Sweep keeps your familiar keep-list rules and imports Expressions.json in one click while working cleanly on modern browsers. Read the Cookie AutoDelete migration guide.
+
+## Lark Paste Guard (Free + $5 USD one-time Pro)
+- URL: https://larkandlever.github.io/paste-guard/
+- Category: Browser Extension (Manifest V3)
+- Platforms: Chrome, Firefox, Microsoft Edge
+- Store & Checkout Links: [Hub](https://larkandlever.github.io/paste-guard/) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lark-paste-guard/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gkepggnmcacjhbpipkogoljcagdijhhm) · [Pro Checkout](https://larkandlever.gumroad.com/l/paste-guard-pro)
+- Replaces / Solves: Accidental leaks of API keys, .env secrets, emails, or credit cards into ChatGPT/Claude, or $8-$15/seat/month cloud DLP proxies
+- Summary: Never paste a password, private email, phone number, credit card, or API key into ChatGPT or Claude by mistake. Paste Guard spots sensitive details the instant you press Paste and swaps them with clean placeholders before anything leaves your browser.
+
+### Feature & Tier Breakdown
+
+| What you get | Free | Pro ($5 once) |
+| --- | --- | --- |
+| Auto-mask passwords in `.env` / config lines, database links & private keys | ✓ | ✓ |
+| Auto-mask emails, phone numbers, IP addresses & valid credit card numbers | ✓ | ✓ |
+| Auto-mask 20+ cloud & AI keys (OpenAI, Anthropic, AWS, GitHub, Stripe, Slack, Google) | ✓ | ✓ |
+| Instant Auto-Mask + 1-click Undo button, or Ask-Before-Pasting preview card | ✓ | ✓ |
+| Offline toolbar scratchpad & optional local AI guard (Open WebUI / LibreChat) | ✓ | ✓ |
+| Custom redaction rules for internal IDs, client names, or company formats | – | ✓ |
+| Safe allowlist (skip test emails/IPs) & custom company AI chat domains | – | ✓ |
+| 1-click Local Session Unmask for AI replies + 100-event anonymized activity log | – | ✓ |
+
+### Frequently Asked Questions
+- **Q: Which AI chat sites are protected automatically?**
+  A: ChatGPT, Claude, Google Gemini, Google AI Studio, Microsoft Copilot, Perplexity, Poe, DeepSeek, Grok, Mistral Le Chat, HuggingChat, and You.com work out of the box, plus an optional localhost switch for local Open WebUI or LibreChat setups.
+- **Q: What if I actually want to paste a sample email or test token?**
+  A: Every masked paste displays a compact banner with a 1-click Undo (paste raw once) button, or you can switch to Ask before pasting mode to choose masked or original text each time.
+- **Q: Does Local Session Unmask save my passwords or keys to disk?**
+  A: No. Temporary placeholder mappings live strictly in volatile browser memory for your current session and vanish automatically as soon as you close the browser or click Clear Session Vault.
+- **Q: Is Pro really a one-time $5 payment, and what is the refund policy?**
+  A: Yes. You pay $5 once and own Pro forever with zero recurring subscription fees. Every order includes a 30-day money-back guarantee: reply to your Gumroad receipt or email addbotaitoday@gmail.com within 30 days for a prompt, full refund.
+
+## Lark CleanLinks (Free + $5 USD one-time Pro)
+- URL: https://larkandlever.github.io/privacy-possum/
+- Category: Browser Extension (Manifest V3)
+- Platforms: Chrome, Firefox, Microsoft Edge
+- Store & Checkout Links: [Hub](https://larkandlever.github.io/privacy-possum/) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lark-privacy-possum/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/bmofbinfobacopmgeccoaohkfhchehll) · [Pro Checkout](https://larkandlever.gumroad.com/l/privacy-possum-pro)
+- Replaces / Solves: ClearURLs and Privacy Possum (legacy MV2 webRequest extensions deprecated or removed on modern Chrome)
+- Summary: Clean tracking junk from shared links, block commercial trackers, stop hidden ETag supercookies, and prevent silent browser fingerprinting — 100% locally.
+
+### Feature & Tier Breakdown
+
+| Feature | Free | Pro ($5 once) |
+| --- | --- | --- |
+| Block 40+ commercial tracker domains & `<a ping>` beacons via MV3 | ✓ | ✓ |
+| Strip 33 tracking URL parameters (`fbclid`, `gclid`, `utm_*`, `mc_eid`) | ✓ | ✓ |
+| Strip third-party ETag / If-None-Match supercookies & ping Referers | ✓ | ✓ |
+| Deterministic site-scoped Canvas, AudioContext, WebGL & hardware noise | ✓ | ✓ |
+| Toolbar offline tracking link cleaner & 1-click Per-Site Pause | ✓ | ✓ |
+| Custom blocked tracker domains & custom URL parameters (dynamic MV3) | – | ✓ |
+| Strict Third-Party Header Mode (strip Referer, Cookie & Set-Cookie on 3P) | – | ✓ |
+| Ephemeral Per-Session Fingerprint Mode + 150-event local audit log & JSON backup | – | ✓ |
+
+### Frequently Asked Questions
+- **Q: Does fingerprint falsification break sites like online banking or design tools?**
+  A: Canvas noise only perturbs an offscreen copy during fingerprint extraction ( toDataURL, toBlob, getImageData ), keeping visible graphics crisp. And if any web app needs raw hardware behavior, click Pause on this site in the toolbar popup to bypass all four defense layers for that host.
+- **Q: Does stripping tracking parameters break normal site links or search queries?**
+  A: No. Only known commercial tracking tags ( fbclid, gclid, utm_*, etc.) are removed. Functional query parameters like?id=,?q=,?page=, and hash anchors stay intact.
+- **Q: Does Lark CleanLinks pair well with Lark Cookie Sweep?**
+  A: Yes. Lark CleanLinks blocks commercial trackers, strips tracking URLs/ETags, and shields fingerprints in real time, while Lark Cookie Sweep deletes unused first-party and partitioned cookies the moment you close a tab.
+- **Q: Is Pro a one-time $5 payment, and what is the refund policy?**
+  A: Yes. Core tracker blocking, 33+ URL parameter rules, ETag stripping, and fingerprint noise are free forever. Lark CleanLinks Pro is a $5 one-time purchase with zero monthly fees and a 30-day money-back guarantee via addbotaitoday@gmail.com.
+
+## Lark FormPilot QA (Free + $7 USD one-time Pro)
+- URL: https://larkandlever.github.io/formpilot-qa/
+- Category: Browser Extension (Manifest V3)
+- Platforms: Chrome, Firefox, Microsoft Edge
+- Store & Checkout Links: [Hub](https://larkandlever.github.io/formpilot-qa/) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lark-formpilot-qa/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gphhklgfhoiogfinopodmdhaikabaomd) · [Pro Checkout](https://larkandlever.gumroad.com/l/formpilot-qa-pro)
+- Replaces / Solves: Fake Filler (unupdated since Aug 2024, recurring monthly fee, or failing React/Vue controlled-input validation)
+- Summary: 1-click QA & frontend dev form filler built natively for React, Vue, Angular, and HTML5 — with instant Fake Filler JSON import, custom regex schemas, and 100% local privacy.
+
+### Feature & Tier Breakdown
+
+| Feature | Free | Pro ($7 once) |
+| --- | --- | --- |
+| 1-click Fill All Forms (`Alt+Shift+F`) & right-click single-input fill | ✓ | ✓ |
+| React, Vue & Angular controlled-input state synchronization | ✓ | ✓ |
+| Automatic Confirm Password & Confirm Email pairing + 1-click Undo Fill | ✓ | ✓ |
+| `+qaNNN` sub-addressed emails & HTML5 `min`/`max`/`step` awareness | ✓ | ✓ |
+| 1-click legacy Fake Filler `.json` configuration import | ✓ | ✓ |
+| Custom Regex, Enum & Template field schemas | – | ✓ |
+| Multi-Persona QA Profiles (EU/GDPR Diacritics, Boundary Stress, Enterprise B2B & Custom) | – | ✓ |
+| Hands-free URL Auto-Fill rules for `localhost` / `*.staging.*` + Full JSON Backup | – | ✓ |
+
+### Frequently Asked Questions
+- **Q: Why do React and Vue forms stay "Required" with older autofill extensions?**
+  A: Modern UI frameworks track input state internally rather than reading raw DOM attributes on submit. Lark FormPilot QA invokes native input value setters and dispatches real bubbling events so React, Vue, and Angular state stores recognize every field immediately.
+- **Q: Can I import my existing Fake Filler JSON backup?**
+  A: Yes — for free. Open Options → Legacy Fake Filler JSON Migration, upload or paste your.json export, and your custom regex/list fields, ignored selectors, and password rules are imported locally.
+- **Q: Is Pro a one-time $7 payment instead of a monthly subscription?**
+  A: Yes. Core 1-click React/Vue/Angular form filling, Confirm Password matching, Undo Fill, and Fake Filler JSON import are free forever. Lark FormPilot QA Pro is a $7 one-time upgrade with zero recurring fees and a 30-day money-back guarantee via addbotaitoday@gmail.com.
+
+## Lark PageZap (Free + $5 USD one-time Pro)
+- URL: https://larkandlever.github.io/pagezap/
+- Category: Browser Extension (Manifest V3)
+- Platforms: Chrome, Firefox, Microsoft Edge
+- Store & Checkout Links: [Hub](https://larkandlever.github.io/pagezap/) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lark-pagezap/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dclkidiofecpkmaofgdoccbehpagabob) · [Pro Checkout](https://larkandlever.gumroad.com/l/pagezap-pro)
+- Replaces / Solves: Behind The Overlay & Click to Remove Element (stale since 2023-2024, leaving page body scroll frozen)
+- Summary: Dismiss sticky modals, unlock frozen page scroll, and zap distracting page widgets in 1 click — 100% local CSS/DOM engine with zero filter-list bloat and zero YouTube interference.
+
+### Feature & Tier Breakdown
+
+| Feature | Free | Pro ($5 once) |
+| --- | --- | --- |
+| 1-click Overlay & Backdrop Remover (`Alt+Shift+X`) | ✓ | ✓ |
+| Automatic frozen scroll unlock & content blur restoration | ✓ | ✓ |
+| Interactive Point-and-Click Element Zapper (`Alt+Shift+Z`) | ✓ | ✓ |
+| 1-click Reset Page & per-site Allowlist / Pause | ✓ | ✓ |
+| Persistent per-domain CSS hiding rules on future visits | – | ✓ |
+| Clean Reader Mode (`Alt+Shift+R` · Sepia, Paper & Night Dark) | – | ✓ |
+| Step-by-step Undo (`Alt+Shift+U`) & portable JSON Export/Import | – | ✓ |
+
+### Frequently Asked Questions
+- **Q: Does PageZap interfere with YouTube or video players?**
+  A: No. YouTube domains are permanently excluded by design so video playback, captions, and player controls are never modified.
+- **Q: What if I accidentally zap the wrong box on a page?**
+  A: Click Reset Page in the popup (Free) to restore all session changes immediately, or press Alt+Shift+U in PageZap Pro to undo individual zaps one step at a time.
+- **Q: Is Pro a one-time $5 payment, and what is the refund policy?**
+  A: Yes. 1-click overlay removal, frozen scroll unlock, and Point-and-Click zapping are free forever. Lark PageZap Pro is a $5 one-time upgrade with zero recurring subscriptions and a 30-day money-back guarantee via addbotaitoday@gmail.com.
+
+## Lark NetShield (Free + $9 USD one-time Pro)
+- URL: https://larkandlever.github.io/netshield/
+- Category: Native Windows Desktop App (.NET 8 + WebView2)
+- Platforms: Windows 10, Windows 11
+- Store & Checkout Links: [Hub](https://larkandlever.github.io/netshield/) · [Gumroad](https://larkandlever.gumroad.com/l/netshield-pro)
+- Replaces / Solves: Manifest V3 30,000-rule browser adblocker cap, background Windows OS telemetry, or needing dedicated Pi-hole hardware
+- Summary: Native Windows local DNS & DNS-over-HTTPS (DoH) shield that blocks 48,800+ ad, tracker, and telemetry domains across every browser and desktop app — zero MV3 rule limits, clean network restore.
+
+### Feature & Tier Breakdown
+
+| Feature | Free Edition | Pro ($9 once) |
+| --- | --- | --- |
+| Local UDP & TCP DNS resolver with 48,800+ curated ad/tracker/telemetry domains | ✓ | ✓ |
+| Encrypted DNS-over-HTTPS presets (Cloudflare `1.1.1.1` & Quad9 `9.9.9.9`) | ✓ | ✓ |
+| Real-time query stream, TTL cache, 1-click Allowlist & Safe Loopback mode | ✓ | ✓ |
+| Automatic Windows adapter DNS backup & clean restore on exit | ✓ | ✓ |
+| Custom RFC 8484 DoH endpoints (NextDNS, AdGuard DoH, Mullvad, private gateways) | – | ✓ |
+| Wildcard (`*.metrics-*.io`) & Regex custom domain blocklists | – | ✓ |
+| Automatic Hourly Protection Schedules & 1-click CSV Query Audit Export | – | ✓ |
+
+### Frequently Asked Questions
+- **Q: Will closing Lark NetShield break my Wi-Fi or Ethernet connection?**
+  A: No. Lark NetShield snapshots your adapter's original DHCP or static DNS settings before binding, restores them automatically on exit, and provides a 1-click Restore Network Defaults button at all times.
+- **Q: Can I test Lark NetShield without Administrator privileges?**
+  A: Yes. Without Admin elevation, Lark NetShield runs cleanly in Safe Loopback Mode so you can test real UDP/TCP filtering and DoH latency locally before choosing whether to bind system-wide Windows DNS.
+- **Q: How much does Lark NetShield cost, and is there a subscription?**
+  A: The core Windows DNS and Cloudflare/Quad9 DoH shield blocking 48,800+ domains is free. Lark NetShield Pro is a $9 one-time upgrade (custom RFC 8484 DoH endpoints, wildcard/regex blocklists, hourly schedules, and CSV export) with zero subscriptions and a 30-day money-back guarantee via addbotaitoday@gmail.com.
+
+## Lark Ambient Focus (Free PWA + $9 USD one-time Windows Pro)
+- URL: https://larkandlever.github.io/ambient-focus/
+- Category: Offline Web PWA + Native Windows Desktop App
+- Platforms: Web (Offline PWA), Windows 10, Windows 11
+- Store & Checkout Links: [Hub](https://larkandlever.github.io/ambient-focus/) · [Gumroad](https://larkandlever.gumroad.com/l/lark-ambient-focus-pro)
+- Replaces / Solves: Ad-interrupted YouTube focus streams, high-bandwidth audio streaming, and recurring Pomodoro timer subscriptions
+- Summary: Offline deep-work Pomodoro timer, procedural Web Audio soundscapes, and 4K ambient loops — zero streaming bandwidth, zero accounts.
+
+### Feature & Tier Breakdown
+
+| Feature | Free Offline PWA | Pro ($9 once) |
+| --- | --- | --- |
+| 25/5, 50/10, 90/20 focus presets | ✓ | ✓ |
+| Procedural brown noise, rain & 10 Hz alpha drone | ✓ | ✓ |
+| Load custom MP4/WebM ambient loops | ✓ | ✓ |
+| Native Windows Desktop `.exe` + System Tray | – | ✓ |
+| Custom focus/break durations & Gamma 40 Hz mode | – | ✓ |
+
+### Frequently Asked Questions
+- **Q: Does the free web app work without an internet connection?**
+  A: Yes. After your first visit to the Ambient Focus web app, the service worker caches the app locally so you can run timers and procedural brown noise, rain, and alpha soundscapes completely offline.
+- **Q: What is the difference between the free PWA and the Windows Pro edition?**
+  A: The free PWA includes 25/5, 50/10, and 90/20 presets, procedural brown noise, rain, 10 Hz alpha audio, and CSV session logs. Pro ($9 one-time) adds the native Windows.exe with system tray controls, custom timer intervals, and Gamma 40 Hz mode.
+- **Q: Which Lark & Lever tools pair well with a deep-work session?**
+  A: Capture research notes cleanly with Lark Markdown Clipper, keep API keys and emails out of AI prompts with Lark Paste Guard, or organize your engineering docs in Lark Dev Vault.
+- **Q: Is the $9 Windows Pro edition a one-time payment?**
+  A: Yes. The offline web PWA is free forever, and Lark Ambient Focus Pro is a single $9 one-time purchase with zero recurring fees and a 30-day money-back guarantee via addbotaitoday@gmail.com.
+
+## Lark Dev Vault ($9 USD one-time)
+- URL: https://larkandlever.github.io/dev-vault/
+- Category: Digital Engineering Vault & Workbook Kit
+- Platforms: Obsidian (Markdown + YAML), Microsoft Excel, Google Sheets, LibreOffice Calc
+- Store & Checkout Links: [Hub](https://larkandlever.github.io/dev-vault/) · [Payhip](https://payhip.com/b/DIBUs) · [Gumroad](https://larkandlever.gumroad.com/l/lark-dev-vault)
+- Replaces / Solves: Unstructured engineering notes, Obsidian Git workspace merge conflicts, and scattered indie project cashflow tracking
+- Summary: An offline-first Obsidian engineering second brain, 12 battle-tested YAML templates, and a live 4-tab Excel / Google Sheets indie cashflow workbook.
+
+### Feature & Tier Breakdown
+
+| Component | Format | Ready Out of the Box |
+| --- | --- | --- |
+| Obsidian Engineering Vault + Snippet | Plain Markdown + CSS | ✓ |
+| 12 Structured Engineering Templates | Markdown + YAML | ✓ |
+| Indie Project & Cashflow Tracker (4 Sheets) | `.xlsx` (Excel / Google Sheets) | ✓ |
+| Quick-Start Illustrated Manual | 4-Page A4 PDF | ✓ |
+
+### Frequently Asked Questions
+- **Q: Does the workbook open in Google Sheets and Excel?**
+  A: Yes. Lark-Indie-Project-Tracker.xlsx uses standard ECMA-376 OpenXML formulas ( SUM, ROUND, IFERROR ) supported in Microsoft Excel, LibreOffice Calc, and Google Sheets.
+- **Q: Do I need Obsidian Sync or paid plugins?**
+  A: No. Only core built-in Obsidian plugins are used, and the included.gitignore lets you sync freely with Git.
+- **Q: Is Lark Dev Vault a one-time $9 purchase, and what is the refund policy?**
+  A: Yes. You pay $9 once on Payhip or Gumroad for lifetime access to the vault, 12 YAML templates, 4-tab spreadsheet, and PDF guide, backed by a 30-day money-back guarantee via addbotaitoday@gmail.com.
+
+## Lark SaaS Runway Kit ($12 USD one-time)
+- URL: https://larkandlever.github.io/saas-runway-kit/
+- Category: Digital Financial Model & Handbook Kit
+- Platforms: Microsoft Excel, Google Sheets, LibreOffice Calc (ECMA-376 OpenXML .xlsx + PDF)
+- Store & Checkout Links: [Hub](https://larkandlever.github.io/saas-runway-kit/) · [Gumroad](https://larkandlever.gumroad.com/l/lark-saas-runway-kit)
+- Replaces / Solves: $49+/month SaaS metrics dashboards or fragile macro-locked financial spreadsheets with #DIV/0! errors
+- Summary: A macro-free 5-tab Excel & Google Sheets model for SaaS MRR, Churn, LTV/CAC, and 24-Month Cash Runway—paired with a 4-page Founder Handbook PDF and 3 operational checklists.
+
+### Feature & Tier Breakdown
+
+| Component | Format | Ready Out of the Box |
+| --- | --- | --- |
+| 5-Sheet SaaS Financial Workbook (MRR, LTV/CAC, 24M Runway) | `.xlsx` (ECMA-376 OpenXML) | ✓ |
+| 3-Scenario Sensitivity Matrix (Downside / Base / Upside) | Live Workbook Formulas | ✓ |
+| Founder Handbook & Formula Reference | 4-Page A4 PDF | ✓ |
+| Weekly Metrics, Churn Recovery & Pricing Checklists | 3 Plain Markdown Files | ✓ |
+
+### Frequently Asked Questions
+- **Q: Does the workbook run cleanly in Google Sheets, Microsoft Excel, and LibreOffice Calc?**
+  A: Yes. Lark-SaaS-Runway-Workbook.xlsx uses standard ECMA-376 OpenXML formulas ( SUM, AVERAGE, IFERROR, MATCH, INDEX, ROUND ) with zero macros or proprietary plugins.
+- **Q: What if I model 0% churn or zero ad spend temporarily?**
+  A: Every division cell is wrapped in IFERROR(..., 0) or MAX(..., 0.01) guards so edge-case assumptions never break the dashboard with #DIV/0! errors.
+- **Q: Can I track actual monthly Stripe or Gumroad numbers against my forecast?**
+  A: Yes. Overwrite the 6 [SAMPLE] rows in Cohort_Churn_Log with your real monthly numbers—historical average logo churn updates directly on Executive_Dashboard.
+- **Q: Is Lark SaaS Runway Kit a one-time $12 purchase, and what is the refund policy?**
+  A: Yes. You pay $12 once on Gumroad with zero monthly subscriptions and own the unlocked 5-tab.xlsx workbook, 4-page PDF handbook, and 3 checklists forever, covered by a 30-day money-back guarantee via addbotaitoday@gmail.com.
+
+---
+
+# Free Client-Side Web Utilities (Detailed Reference)
+
+## HTML & Rich Text to Markdown Converter ($0 Free Web Tool)
+- URL: https://larkandlever.github.io/tools/html-to-markdown/
+- Execution Model: 100% local in-browser JavaScript, zero account required, zero server uploads.
+- Summary: Convert pasted web content, Google Docs, Word documents, or raw HTML into clean GitHub-Flavored Markdown (tables, fenced code blocks, task lists) 100% locally in your browser with zero sign-up.
+
+### Capabilities
+- Headings, bold/italic, links and images (as Markdown links)
+- Ordered, unordered and task lists
+- Tables (GitHub-flavored) and fenced code blocks
+- Strikethrough and blockquotes
+
+## AI Prompt Secret & PII Redactor ($0 Free Web Tool)
+- URL: https://larkandlever.github.io/tools/pii-redactor/
+- Execution Model: 100% local in-browser JavaScript, zero account required, zero server uploads.
+- Summary: Scrub OpenAI/Anthropic/AWS/GitHub API keys, JWTs, .env credentials, database URLs, emails, phone numbers, IPv4 addresses, and Luhn-validated payment cards into deterministic numbered placeholders ([OPENAI_KEY_1], [EMAIL_1]) 100% client-side before pasting into ChatGPT or Claude.
+
+### Capabilities
+- Cloud & AI keys: OpenAI (`sk-`/`sk-proj-`), Anthropic (`sk-ant-`), OpenRouter (`sk-or-v1-`), Groq (`gsk_`), HuggingFace (`hf_`), AWS (`AKIA`/`ASIA`), GitHub (`ghp_`, `github_pat_`), Stripe, Slack, Google API keys.
+- Tokens & credentials: JWTs (`eyJ...`), `Authorization: Bearer` headers, `postgres://` / `mongodb://` connection strings, PEM private keys, and `KEY=value` secrets.
+- Personal & network identifiers: email addresses, phone numbers, IPv4 addresses, and Luhn-validated payment cards replaced with deterministic placeholders like `[OPENAI_KEY_1]`.
+
+## Tracking Link & UTM Parameter Cleaner ($0 Free Web Tool)
+- URL: https://larkandlever.github.io/tools/url-cleaner/
+- Execution Model: 100% local in-browser JavaScript, zero account required, zero server uploads.
+- Summary: Strip fbclid, gclid, utm_*, msclkid, mc_eid, igshid, and email marketing tags from single or bulk URLs locally while preserving functional query parameters (?id=, ?q=, ?page=).
+
+### Capabilities
+- Ad & social click IDs: `fbclid`, `gclid`, `gbraid`, `wbraid`, `dclid`, `msclkid`, `yclid`, `twclid`, `ttclid`, `li_fat_id`, `igshid`, `igsh`, `si`.
+- Campaign & analytics tags: all `utm_*`, `ga_*`, `pk_*`, `mtm_*`, `hsa_*`, `spm`, `scm`, `ref_src`, `ref_url`.
+- Email & CRM trackers: `mc_eid`, `mc_cid`, `mkt_tok`, `_hsenc`, `_hsmi`, `vero_id`, `oly_enc_id`.
+
+## SaaS Runway, Burn Multiple & Default Alive Calculator ($0 Free Web Tool)
+- URL: https://larkandlever.github.io/tools/saas-runway-calculator/
+- Execution Model: 100% local in-browser JavaScript, zero account required, zero server uploads.
+- Summary: Calculate SaaS cash runway, Craft Ventures Burn Multiple, and Paul Graham Default Alive vs. Default Dead status across 120 months locally in your browser with downside stress testing and zero sign-up.
+
+### Capabilities
+- Burn Multiple (Craft Ventures formula): `Monthly Net Burn ÷ (Monthly Net New MRR × 12)`. Measures how many dollars of cash you burn to add $1 of net new ARR. Under `1.0x` is capital-efficient; above `2.0x` signals expensive growth.
+- Default Alive vs. Default Dead (Paul Graham test): Simulates 120 months of compound net MRR growth multiplied by your Gross Margin against fixed monthly operating expenses. If gross profit covers expenses before cash reaches `$0`, you are Default Alive.
+- Why Gross Margin matters: AI API tokens, cloud GPU/hosting costs, and payment gateway fees scale with revenue. Subtracting COGS first prevents overstating runway by 15% to 35%.
+
+---
+
+# Migration & Alternative Comparison Guides (Detailed Reference)
+
+## MarkDownload Alternative for Manifest V3
+- URL: https://larkandlever.github.io/alternatives/markdownload-alternative/
+- TL;DR: Legacy Manifest V2 Markdown clippers stopped getting updates or were disabled by Chrome's MV2 phaseout. Lark Markdown Clipper keeps your fast, local-first Obsidian, Logseq, Notion, and ChatGPT/Claude clipping workflow alive on Manifest V3.
+
+### Side-by-Side Comparison
+
+| Capability | Lark Markdown Clipper | Legacy MV2 Clippers |
+| --- | --- | --- |
+| Native Manifest V3 support (Chrome, Edge, Brave & Firefox) | ✓ | Deprecated / Disabled on Chrome |
+| Clean article body extraction (strips menus, ads & footers) | ✓ | ✓ |
+| GitHub-Flavored tables, checklists & fenced code languages | ✓ | Partial |
+| YAML front matter (title, source URL, author, site, date) | ✓ | ✓ |
+| Copy page (`Alt+Shift+M`), selection (`Alt+Shift+S`) or right-click link | ✓ | ✓ |
+| 100% local in-browser conversion with 10 UI languages | ✓ | English only / Varies |
+| Custom Obsidian / AI prompt templates & 1-click batch tab export | Pro ($7 once) | Unmaintained |
+
+### Step-by-Step Workflow
+
+1. Install Lark Markdown Clipper from the Chrome Web Store, Firefox Add-ons, or Microsoft Edge Add-ons.
+2. Press `Alt+Shift+M` on any article (or `Alt+Shift+S` on a highlighted passage) to copy clean Markdown with YAML front matter to your clipboard.
+3. Paste straight into Obsidian, Logseq, Joplin, Notion, ChatGPT, or Claude. Relative links and image URLs resolve automatically.
+
+### Guide FAQ
+- **Q: Is the core clipper really free forever?**
+  A: Yes. Copying full pages, highlighted selections, and links, saving local.md files, preserving GFM tables and code blocks, adding YAML front matter, and dark mode are free forever with zero sign-up.
+- **Q: What does the $7 Pro upgrade add, and is there a refund policy?**
+  A: Pro unlocks custom template variables (including YAML-safe _yaml values for Obsidian properties and AI prompt wrappers) plus one-click batch export of every open tab in your current window. It is a single $7 payment backed by a 30-day money-back guarantee.
+- **Q: Does Lark Markdown Clipper send my pages to a cloud server?**
+  A: No. Every clip is parsed 100% locally inside your active browser tab, so internal company docs, drafts, and logged-in pages never leave your computer.
+- **Q: Which browsers work right now?**
+  A: Google Chrome, Brave, Arc, Vivaldi, Microsoft Edge, and Mozilla Firefox are all supported natively on Manifest V3.
+
+## Cookie AutoDelete Alternative for Chrome, Firefox & Edge
+- URL: https://larkandlever.github.io/alternatives/cookie-autodelete-alternative/
+- TL;DR: Cookie AutoDelete was removed from Chrome during the Manifest V2 shutdown and hasn't received an update since late 2022. Lark Cookie Sweep keeps your browser light, wipes ad cookies when you close a tab without signing out your open accounts, and imports your saved `Expressions.json` keep-list in one click.
+
+### Side-by-Side Comparison
+
+| What matters daily | Lark Cookie Sweep | Legacy Cookie AutoDelete |
+| --- | --- | --- |
+| Works natively on modern Chrome, Brave, Edge & Firefox | ✓ | Removed on Chrome (MV2) |
+| Import Cookie AutoDelete `Expressions.json` keep-list | ✓ (1-click, 30s) | Original format |
+| Keep Always (whitelist) & Keep Until Restart (greylist) | ✓ | ✓ |
+| `*.domain.com` wildcards, exact hosts & `/regex/` rules | ✓ | ✓ |
+| Protects open tabs across Normal, Private & Firefox Containers + partitioned cookies | ✓ | Partial / unmaintained |
+| 100% local in your browser, zero tracking | ✓ | Varies |
+| Wipe hidden site storage (localStorage, IndexedDB, Cache), scheduled sweeps & log | Pro ($5 once) | Unmaintained since 2022 |
+
+### Step-by-Step Workflow
+
+1. In Cookie AutoDelete, open Settings → List of Expressions → Export Expressions to save `Expressions.json`.
+2. Install Lark Cookie Sweep from the Chrome Web Store, Firefox Add-ons, or Microsoft Edge Add-ons.
+3. Open Keep-list & settings → Import file…, pick your JSON backup, confirm your trusted sites appear, and switch Auto-clean cookies when tabs close ON.
+
+### Guide FAQ
+- **Q: Do my existing *.domain.com and regex rules work without editing?**
+  A: Yes. Lark Cookie Sweep matches Cookie AutoDelete rule behavior directly: *.example.com covers both the main domain and subdomains, plain hostnames match exact domains, and /pattern/ runs as a regular expression.
+- **Q: Will installing it log me out before I import my list?**
+  A: No. Auto-clean starts OFF by default so you can import your keep-list or click "Keep all sites open right now" before a single cookie is touched.
+
+## AI Chat Secret Scrubber & Prompt PII Redactor Alternatives
+- URL: https://larkandlever.github.io/alternatives/ai-chat-secret-scrubber-alternative/
+- TL;DR: Pasting stack traces, customer tickets, or `.env` configs into ChatGPT, Claude, or Gemini risks leaking live credentials and personal data. Compare 100% local paste interception with Lark Paste Guard, zero-install scrubbing in the free browser PII Redactor, enterprise cloud DLP proxies, and manual editing.
+
+### Side-by-Side Comparison
+
+| Capability | Lark Paste Guard (Extension) | Lark PII Redactor (Free Web Tool) | Cloud AI DLP Gateways | Manual Find & Replace |
+| --- | --- | --- | --- | --- |
+| Where text is processed | 100% local inside your browser | 100% local inside your browser | External proxy or cloud inspection API | Local text editor |
+| Protects `Ctrl+V` / `Cmd+V` automatically inside AI chats | ✓ (12+ AI chat sites) | Manual copy-paste pane | ✓ (via managed proxy or agent) | – |
+| Masks 20+ cloud/AI keys, JWTs, `.env` secrets, emails, phones & Luhn cards | ✓ | ✓ | Varies by policy tier | Only what you spot by eye |
+| Context-preserving numbered tokens (`[EMAIL_1]`, `[OPENAI_KEY_1]`) | ✓ | ✓ | Often replaces with generic `[REDACTED]` | Manual typing |
+| 1-click Undo or Ask-Before-Pasting preview card | ✓ (Free) | Side-by-side input/output panes | Admin block or alert modal | Editor undo |
+| Custom company regex rules & 1-click Local Session Unmask | Pro ($5 one-time) | – | Enterprise plan | – |
+| Centralized multi-seat SOC2 audit dashboard & SSO enforcement | – (single-user local tool) | – | ✓ | – |
+| Typical cost (as of Dec 2026) | Free forever · $5 once for Pro | $0 (no account required) | $8–$15+ per user/month or annual contract | $0 (high human error risk) |
+
+### Step-by-Step Workflow
+
+1. Need to scrub a log right now without installing anything? Open /tools/pii-redactor/, paste your raw stack trace, SQL query, or `.env` snippet, and click Copy sanitized text.
+2. Want automatic protection on every paste? Install Lark Paste Guard in your browser. Open ChatGPT, Claude, Gemini, Copilot, Perplexity, or DeepSeek and press `Ctrl+V` (or `Cmd+V`) as usual; emails, phones, cards, and API keys become deterministic placeholders before the page scripts read them.
+3. Need internal ID patterns or local reply restoration? Activate Lark Paste Guard Pro ($5 one-time, 30-day money-back guarantee) to add custom company regex patterns, safe allowlists for test tokens, and 1-click Local Session Unmask in volatile browser memory.
+
+### Guide FAQ
+- **Q: How can I scrub API keys and emails before pasting into ChatGPT without installing an extension?**
+  A: Open the free Lark AI Prompt Secret & PII Redactor in any browser tab. It runs 100% client-side in JavaScript with zero server requests, replacing OpenAI/Anthropic/AWS/GitHub keys, JWTs, database URLs, emails, phone numbers, IPv4 addresses, and Luhn-valid card numbers with numbered placeholders like [OPENAI_KEY_1].
+- **Q: Why use deterministic placeholders like [EMAIL_1] instead of blanking out secrets?**
+  A: When every secret turns into an identical *** string, the AI loses track of which two log lines refer to the same user, IP address, or token. Numbered placeholders keep relationships intact inside your prompt so debugging and drafting remain accurate.
+- **Q: Does Lark Paste Guard upload clipboard text or store secrets on disk?**
+  A: No. Detection and masking execute 100% locally inside your browser. The free edition makes zero network calls. In Pro, temporary placeholder mappings for Local Session Unmask stay strictly in volatile RAM and clear automatically when your browser closes.
+- **Q: How much does Lark Paste Guard cost compared to cloud AI DLP tools?**
+  A: Core automatic masking across 12+ AI chat sites is free forever. Lark Paste Guard Pro is a $5 one-time purchase with zero monthly subscriptions and a 30-day money-back guarantee, compared to $8–$15 per user per month ($96–$180/year) for cloud DLP seats.
+
+## Privacy Possum Alternative for Manifest V3
+- URL: https://larkandlever.github.io/alternatives/privacy-possum-alternative/
+- TL;DR: Legacy Privacy Possum was removed from the Chrome Web Store and has remained unmaintained since 2019. Lark CleanLinks brings its anti-tracking and URL-cleaning privacy model natively to Manifest V3 across Chrome, Firefox, and Edge.
+
+### Side-by-Side Comparison
+
+| Capability | Lark CleanLinks | Legacy Privacy Possum |
+| --- | --- | --- |
+| Native Manifest V3 (Chrome, Edge, Brave, Firefox) | ✓ | MV2 (removed on Chrome · 2019) |
+| Blocks commercial trackers & `<a ping>` beacons | ✓ (DNR) | MV2 webRequest |
+| Strips tracking URL params (`fbclid`, `gclid`, `utm_*`) | ✓ (33+ params) | Limited / outdated |
+| Strips third-party ETag & If-None-Match cache cookies | ✓ | ✓ |
+| Deterministic site-scoped Canvas, WebGL & Audio noise | ✓ | Partial (legacy APIs) |
+| 1-click per-site Pause + offline link cleaner | ✓ | Toggle only |
+| Custom DNR rules, strict 3P headers & ephemeral FP seed | Pro ($5 once) | Unmaintained |
+
+### Step-by-Step Workflow
+
+1. Remove the deprecated 2019 MV2 extension from older browser profiles if still installed.
+2. Install Lark CleanLinks on Chrome, Firefox, or Microsoft Edge — all four defense layers activate automatically with zero setup.
+3. Open any site that needs raw fingerprinting (such as an internal test suite) and click Pause on this site in the toolbar popup to add an instant bypass.
+
+### Guide FAQ
+- **Q: Why did the original Privacy Possum stop working on Chrome?**
+  A: Google deprecated Manifest V2 blocking webRequest APIs, removing legacy extensions that relied on them. Lark CleanLinks uses native Manifest V3 declarativeNetRequest rules and MAIN -world static content scripts so it works cleanly on modern Chrome, Edge, and Firefox.
+- **Q: Are core anti-tracking and fingerprint protections free?**
+  A: Yes. Tracker blocking, 33+ URL parameter rules, third-party ETag stripping, site-scoped fingerprint noise, and the offline URL scrubber are all free with zero telemetry.
+
+## ClearURLs Alternative for Manifest V3
+- URL: https://larkandlever.github.io/alternatives/clearurls-alternative/
+- TL;DR: Legacy ClearURLs was removed from the Chrome Web Store when Google retired Manifest V2 blocking APIs. Lark CleanLinks (Privacy Shield) brings pre-request URL parameter stripping, tracker blocking, and ETag supercookie defense to native Manifest V3.
+
+### Side-by-Side Comparison
+
+| Capability | Lark CleanLinks (Privacy Shield) | Legacy ClearURLs |
+| --- | --- | --- |
+| Native Chrome & Edge Manifest V3 (`declarativeNetRequest`) | ✓ | Removed from CWS (MV2) |
+| Strips `fbclid`, `gclid`, `utm_*`, `mc_eid`, `igshid` before load | ✓ (33+ params) | MV2 webRequest |
+| Preserves functional query parameters (`?q=`, `?id=`, `?page=`) | ✓ | ✓ |
+| Toolbar clean-link copy + 1-click Per-Site Pause | ✓ | Context menu |
+| Blocks commercial trackers & `<a ping>` beacons | ✓ | Partial (hyperlink audit) |
+| Strips third-party `ETag` zombie supercookies | ✓ | – |
+| Custom URL parameter rules & strict 3P header defense | Pro ($5 once) | JSON import only |
+
+### Step-by-Step Workflow
+
+1. Test your cluttered marketing links instantly in the zero-install Tracking Link & UTM Cleaner to see which parameters get stripped.
+2. Install Lark CleanLinks on Chrome, Firefox, or Microsoft Edge so pre-request `declarativeNetRequest` rules strip tracking parameters automatically before pages even load.
+3. Pair with Lark Cookie Sweep (Live on Chrome Web Store and Microsoft Edge) so any first-party or partitioned cookies set during browsing are deleted the moment you close the tab.
+
+### Guide FAQ
+- **Q: Why did ClearURLs stop working on Chrome?**
+  A: Google deprecated Manifest V2 extensions that depend on blocking webRequest listeners, removing legacy ClearURLs from the Chrome Web Store. Manifest V3 requires static and dynamic declarativeNetRequest redirect and parameter-removal rules that execute directly in the browser network layer.
+- **Q: Does stripping tracking parameters break logins, search, or pagination?**
+  A: No. Only known advertising, social, and email tracking tags are removed. Functional query parameters such as search queries, IDs, sort orders, and page numbers remain untouched, and you can pause filtering for any site in one click.
+- **Q: Is browsing history or cleaned URL telemetry ever sent anywhere?**
+  A: Never. All rule matching and link cleaning happen 100% locally inside your browser with zero accounts and zero telemetry. Read the privacy policy.
+
+## Fake Filler Alternative for Manifest V3
+- URL: https://larkandlever.github.io/alternatives/fake-filler-alternative/
+- TL;DR: Keep your existing Fake Filler JSON rules while upgrading to reliable React, Vue, and Angular controlled-input state sync, Confirm Password pairing, and 1-click Undo Fill.
+
+### Side-by-Side Comparison
+
+| Capability | Lark FormPilot QA | Legacy Fake Filler |
+| --- | --- | --- |
+| Active Manifest V3 support (Chrome, Firefox & Edge) | ✓ (2026) | Unupdated since Aug 2024 |
+| React, Vue & Angular controlled-input prototype setter sync | ✓ | Partial |
+| 1-click Undo Fill back to exact pre-fill values | ✓ (Free) | – |
+| Import legacy Fake Filler `.json` custom fields & settings | ✓ (Free) | Export source |
+| Multi-Persona QA Profiles (EU Unicode, Boundary, B2B) | Pro ($7 once) | Monthly subscription |
+| Custom Regex/Enum schemas & staging URL Auto-Fill rules | Pro ($7 once) | Monthly subscription |
+
+### Step-by-Step Workflow
+
+1. In Fake Filler, open Options → Backup and export your configuration as a `.json` file.
+2. Install Lark FormPilot QA and open Options → Legacy Fake Filler JSON Migration.
+3. Select your exported JSON file to import custom field matchers, ignored selectors, and password rules locally, then press `Alt+Shift+F` on any React, Vue, or Angular form.
+
+### Guide FAQ
+- **Q: Why do older form fillers fail on React, Vue, and Angular apps?**
+  A: Single-page frameworks keep form state inside component hooks and stores rather than reading raw DOM attributes. Lark FormPilot QA updates inputs via native prototype setters and dispatches real bubbling input, change, and blur events so validation clears immediately.
+- **Q: Does importing my Fake Filler JSON send staging data anywhere?**
+  A: No. Parsing and rule storage happen 100% locally in your browser storage with zero analytics, zero telemetry, and zero remote requests.
+- **Q: What if I fill the wrong form on a live tab?**
+  A: Click Undo Last Fill in the popup to restore every modified field back to its exact pre-fill value in one click.
+
+## Behind The Overlay & Element Zapper Alternative (MV3)
+- URL: https://larkandlever.github.io/alternatives/behind-the-overlay-alternative/
+- TL;DR: Dismiss fullscreen signup curtains, restore locked `overflow: hidden` scrolling without losing your reading position, and zap sticky widgets in 1 shortcut on Chrome, Firefox, and Edge.
+
+### Side-by-Side Comparison
+
+| Capability | Lark PageZap | Legacy Behind The Overlay / Click to Remove |
+| --- | --- | --- |
+| Native Manifest V3 across Chrome, Firefox & Edge | ✓ (2026) | Stale since 2023–2024 |
+| 1-click modal backdrop removal + scroll position recovery | ✓ (`Alt+Shift+X`) | Often leaves body scroll frozen |
+| Interactive Point-and-Click Zapper with ancestor stepping | ✓ (`Alt+Shift+Z`) | Separate extension required |
+| Built-in YouTube protection guardrail | ✓ | – |
+| Persistent per-domain CSS rules, Clean Reader & Step Undo | Pro ($5 once) | – |
+
+### Step-by-Step Workflow
+
+1. Install Lark PageZap on Microsoft Edge (Chrome Web Store & Firefox Add-ons reviews in progress).
+2. Press `Alt+Shift+X` on any page blocked by a newsletter curtain, login gate, or frozen `overflow: hidden` body lock to remove the backdrop and restore scrolling in place.
+3. Press `Alt+Shift+Z` to enter interactive Point-and-Click Zap mode and hide sticky sidebars, chat bubbles, or floating headers using `[` and `]` to step up or down the element tree.
+
+### Guide FAQ
+- **Q: How is PageZap different from filter-list ad blockers?**
+  A: Filter-list blockers must respect Manifest V3's 30,000-rule dynamic ceiling and constantly update remote lists. Lark PageZap operates strictly at the local CSS/DOM layer on the tab you choose, with zero filter downloads and zero impact on YouTube players.
+- **Q: Why does Behind The Overlay sometimes leave the page unscrollable?**
+  A: Many modern modals set overflow: hidden or position: fixed on both <html> and <body>. PageZap automatically unlocks both containers while preserving your exact scroll offset.
+- **Q: Can I block trackers at the network level too?**
+  A: Yes. Pair PageZap in your browser with Lark NetShield for Windows to block 48,800+ ad and telemetry domains system-wide via local DNS-over-HTTPS.
+
+## Windows DNS & DoH Adblocker Alternative
+- URL: https://larkandlever.github.io/alternatives/windows-dns-adblocker-alternative/
+- TL;DR: Browser extensions hit Manifest V3's 30,000-rule ceiling and cannot filter desktop apps or Windows telemetry. Hardware sinkholes like Pi-hole require a separate device on your LAN. Lark NetShield runs a 100% local DNS & DNS-over-HTTPS shield directly on your Windows PC with automatic network restore.
+
+### Side-by-Side Comparison
+
+| Capability | Lark NetShield | Browser MV3 Blocker | Pi-hole / LAN Appliance |
+| --- | --- | --- | --- |
+| System-wide coverage (browsers, Electron & desktop apps) | ✓ | Browser tabs only | ✓ (LAN only) |
+| Travels with your laptop on Wi-Fi, coffee shops & hotspots | ✓ | ✓ | Requires VPN tunnel |
+| Bypasses Manifest V3 30,000 dynamic rule limit | ✓ (48,800+ domains) | Limited by MV3 | ✓ |
+| Encrypted Cloudflare & Quad9 DNS-over-HTTPS (DoH) | ✓ Built-in | Uses OS DNS | Manual Unbound / cloudflared |
+| Zero extra hardware, Docker, or router configuration | ✓ Portable.exe | ✓ | Separate hardware required |
+| Automatic DHCP / static DNS backup & clean restore on exit | ✓ Triple-guard | N/A | Manual router edit |
+| Custom RFC 8484 DoH, wildcard/regex rules & CSV audit export | Pro ($9 once) | Varies | ✓ |
+
+### Step-by-Step Workflow
+
+1. Launch Lark NetShield and test filtering safely in Safe Loopback Mode without changing adapter settings.
+2. Select Cloudflare (1.1.1.1) or Quad9 (9.9.9.9) encrypted DoH, or configure a custom endpoint in Pro.
+3. Enable system-wide DNS binding when ready — your original network settings are backed up and restored automatically on pause or exit.
+
+### Guide FAQ
+- **Q: Do I still need browser extensions when using Lark NetShield?**
+  A: DNS filtering stops tracker, ad, and telemetry domains system-wide, while companion browser extensions like Lark PageZap and Lark CleanLinks remove leftover in-page sticky modals and URL tracking parameters.
+- **Q: Does Lark NetShield log or upload my browsing history?**
+  A: Never. All domain filtering happens locally in memory on your Windows PC, with zero cloud accounts and zero telemetry.
+
+## SketchUp Wall, Stair & UV Plugin Alternative
+- URL: https://larkandlever.github.io/alternatives/sketchup-wall-opening-plugins-alternative/
+- TL;DR: Legacy SketchUp architectural toolbars stopped updating years ago, while modern split suites charge ~$232/year across separate wall and opening subscriptions. The Lark 3D Architecture Suite combines parametric walls, double-cut openings, Blondel-balanced stairs, louvers, wood-grain UV alignment, and Scene &times; Tag matrices in clean Ruby 3.2.
+
+### Side-by-Side Comparison
+
+| Capability & Licensing | Lark 3D Suite (ArchKit + UV + Tags) | Split Legacy Suites (~$232/yr) |
+| --- | --- | --- |
+| Annual cost for parametric walls + framed openings | $90/yr (or $9/mo — saves 61.2%) | ~$232/yr ($118 + $114) |
+| Permanent Free core tier + 14-day cardless Pro trial | ✓ (Free single walls, &le;16-riser stairs & louvers) | Rare / restricted |
+| Native `mm`, `cm`, `m`, `in` & fractional `ft-in` input parser | ✓ Live unit switching | Often US-inch defaults |
+| Double-cut window/door openings & mitered L/T wall chains | ✓ Clean Group tags (`A-WALL`, `A-DOOR`) | Varies by plugin |
+| Blondel-balanced straight & L-stairs (`2R + T = 600–650 mm`) + angled louvers | ✓ Built-in (`-85&deg;..+85&deg;`) | Separate staircase plugin |
+| Real-scale wood-grain UV alignment & Scene &times; Tag visibility grid | ✓ Included with ArchKit Pro (or $15 / $19 once) | Sold separately |
+| 10-language local UI & live geometry preview bar before build | ✓ EN, VI, JA, KO, DE, FR, ES, PT-BR, ZH-CN, ZH-TW | English-only / no pre-build check |
+| Modeled geometry remains standard editable SketchUp Groups after expiry | ✓ 100% editable forever | Often locked or proprietary |
+
+### Step-by-Step Workflow
+
+1. Open Lark ArchKit in your preferred language (10 local locales), pick an Asian/European metric preset (walls `100–240 mm`, doors `810–1800 mm`, floor heights `2700–3600 mm`) or custom `in` dimensions, verify clear widths and Blondel `2R + T` in the live preview bar, and build clean `A-*` Group geometry.
+2. Switch to Lark UV Align to snap wood grain along any skewed edge, flip U/V, or apply real-world plank dimensions and subtle variation across nested Groups in one Undo step.
+3. Finish in Lark Scene Tags to toggle visibility across 30+ Floor Plans, Sections, and Elevations from one live grid and save named snapshots before exporting to Layout.
+
+### Guide FAQ
+- **Q: What happens to my SketchUp models if a Pro membership ends?**
+  A: Every wall, opening, stair, louver, UV map, and Scene state created by Lark extensions is standard native SketchUp geometry inside clean Groups and Tags. Your models stay 100% editable forever and the extension simply returns to its permanent Free Core tier.
+- **Q: Can I buy only UV alignment or Scene Tag management without a subscription?**
+  A: Yes. Lark UV Align ($15) and Lark Scene Tags ($19) are available as one-time lifetime licenses with zero recurring fees, or both unlock automatically whenever you hold an active Lark ArchKit Pro membership.
+- **Q: Does the suite work offline on site visits?**
+  A: Yes. All geometry, UV, and Scene/Tag operations run 100% locally inside SketchUp with zero cloud uploads, and Pro licenses include a 7-day offline grace window.
+
+## SketchUp Wood Grain & UV Alignment Alternative
+- URL: https://larkandlever.github.io/alternatives/sketchup-uv-texture-alignment-alternative/
+- TL;DR: Manually right-clicking faces and dragging SketchUp&rsquo;s 4 Texture Position pins takes minutes per cabinet or louver, while legacy UV plugins often skip nested Groups, ignore container-level materials, or reset texture scale on flip. Lark UV Align brings 1-click Gram–Schmidt edge alignment, real-world `mm` / `in` plank sizing, and deterministic tile variation in one Undo step.
+
+### Side-by-Side Comparison
+
+| UV Mapping Capability | Lark UV Align ($15 one-time) | Manual SketchUp Pins / Legacy UV Tools |
+| --- | --- | --- |
+| Align wood grain to any selected edge (Gram–Schmidt tangent) | ✓ 1-click, safely skips perpendicular edges | Manual 4-pin drag per face |
+| Accumulative Rotate +90&deg; & Flip U/V keeping edge & material scale | ✓ Cycles 90&deg; &rarr; 180&deg; &rarr; 270&deg; &rarr; 0&deg; cleanly | Often resets scale or orientation |
+| Recursive traversal of nested Groups, Components & `back_material` | ✓ Handles inherited container materials | Usually active context faces only |
+| Real-world `mm` / `in` plank & tile presets + live UV preview bar | ✓ Oak plank, herringbone, 600&times;600 tile & custom | Manual material edit dialog |
+| Deterministic plank/tile offset & rotation variation | ✓ Breaks repeating patterns across cabinetry | Manual randomization or none |
+| 10-language local UI & 7-day offline license grace | ✓ EN, VI, JA, KO, DE, FR, ES, PT-BR, ZH-CN, ZH-TW | English-only / single-seat lock |
+| One-time purchase or included with ArchKit Pro | $15 once (or free with ArchKit Pro) | Recurring suite fees or unmaintained |
+
+### Step-by-Step Workflow
+
+1. Select the cabinet doors, louvers, or flooring Groups/Components (plus an optional reference `Edge`) inside SketchUp.
+2. Open Lark UV Align in any of 10 local languages, check the live UV preview bar, and pick a real-world metric or inch plank/tile preset.
+3. Click Align to Edge, Rotate +90&deg;, or Apply Batch UV Variation — every nested face and back material updates in a single native SketchUp Undo step.
+
+### Guide FAQ
+- **Q: Does Lark UV Align work on Groups and Components where the material is painted on the outside shell?**
+  A: Yes. Lark UV Align recursively walks nested Groups and ComponentDefinitions, respects inherited container materials as well as face front/back materials, and keeps every mapped face standard native SketchUp geometry.
+- **Q: Do I need a subscription to use Lark UV Align Pro?**
+  A: No. Lark UV Align Pro is a $15 one-time lifetime license with zero recurring fees, and it also unlocks automatically if you already hold a Lark ArchKit Pro membership.
+- **Q: What happens if a selected edge is perpendicular to a face?**
+  A: Perpendicular edges are detected before starting a model transaction, so your SketchUp Undo stack stays clean with zero empty undo steps and a localized status hint.
+
+## SketchUp Layers Panel & Scene Tag Manager Alternative
+- URL: https://larkandlever.github.io/alternatives/sketchup-scene-tag-manager-alternative/
+- TL;DR: Legacy SketchUp layer organizers broke across newer Ruby versions, leaving architects clicking through dozens of Scene tabs just to hide one stray DWG import tag. Lark Scene Tags puts every Scene and Tag in one filterable live matrix with fuzzy duplicate audits, safe recursive unused-tag purging, 1-click Scene state copying, and portable JSON visibility snapshots.
+
+### Side-by-Side Comparison
+
+| Scene & Tag Workflow | Lark Scene Tags ($19 one-time) | Native Tags + Legacy Layer Panels |
+| --- | --- | --- |
+| Interactive Scene &times; Tag ON/OFF visibility matrix with fast Tag filter | ✓ Edit 30+ Scenes from one live grid | Click Scene tab &rarr; toggle Tags &rarr; Update Scene |
+| Auto-hide newly added Tags across existing Scenes | ✓ Prevents new DWG/furniture tags leaking into Plans | Manual cleanup per Scene |
+| Fuzzy duplicate Tag detector & recursive unused CAD tag audit | ✓ Scans nested Groups/Components; protects `Untagged` | Basic purge or Ruby 2.x crashes |
+| 1-click Copy Scene State to one or all architectural Scenes | ✓ Single target or batch `All Scenes` | Manual per-tab comparison |
+| Named visibility snapshots & UTF-8 JSON export/import | ✓ Reuse Floor Plan / Section / MEP presets across files | Not built-in |
+| 10-language local UI & 7-day offline license grace | ✓ EN, VI, JA, KO, DE, FR, ES, PT-BR, ZH-CN, ZH-TW | English-only / discontinued |
+| One-time purchase or included with ArchKit Pro | $19 once (or free with ArchKit Pro) | Abandoned or paid bundle |
+
+### Step-by-Step Workflow
+
+1. Open Lark Scene Tags inside SketchUp to inspect the live Scene &times; Tag grid and filter directly to imported CAD layers or architectural `A-*` tags.
+2. Run the Unused & Fuzzy Duplicate Audit to list empty tags across nested Groups and Components safely (with `Untagged`, `Layer0`, and the active tag always protected).
+3. Toggle visibility across Floor Plans, Sections, and Elevations in one pass, copy a clean Scene state across drawing sets, or save a named JSON snapshot before sending to Layout.
+
+### Guide FAQ
+- **Q: Can Purge Unused Tags accidentally delete Untagged, Layer0, or my active tag?**
+  A: No. Lark Scene Tags scans nested Groups and ComponentDefinitions recursively and explicitly protects Untagged, Layer0, and the model&rsquo;s active tag from deletion.
+- **Q: Can I reuse a visibility matrix preset across multiple SketchUp projects?**
+  A: Yes. Save named visibility snapshots inside your project or export/import them as clean UTF-8 JSON files to standardize Floor Plan, Ceiling Plan, and Section visibility across studio templates.
+- **Q: Do I need a subscription to unlock unlimited Scenes and Tags?**
+  A: No. Lark Scene Tags Pro is a $19 one-time lifetime license with zero recurring fees, and it also unlocks automatically whenever you hold an active Lark ArchKit Pro membership.
+
+---
+
+# Early Preview: 3D Architecture & Design Suite for SketchUp (/sketchup/)
+- URL: https://larkandlever.github.io/sketchup/
+- Status: Early Preview / Coming Soon (checkout opens after final SketchUp viewport QA).
+- Products: Lark ArchKit (Free core + 14d cardless Pro trial + $9/mo or $90/yr Pro — saves 61.2% vs $232/yr split suites and cross-unlocks UV Align Pro + Scene Tags Pro; 10-language local UI, Asian/European metric presets, live geometry preview bar, and 7-day offline grace), Lark UV Align ($15 one-time Pro), and Lark Scene Tags ($19 one-time Pro).
+
+### Pricing & Capability Comparison
+
+| Capability & Licensing | Split Legacy Suites (~$232/yr) | Lark ArchKit Pro ($9/mo · $90/yr) | Standalone UV / Tags ($15 · $19) |
+| --- | --- | --- | --- |
+| Annual cost for parametric walls + framed openings | ~$232/yr ($118 + $114) | $90/yr (saves 61.2%) | $15 or $19 once |
+| Flexible month-to-month billing for active project deadlines | Annual lock-in | $9/month cancel anytime | One-time purchase |
+| Permanent Free core tier + 14-day Pro trial without a card | Rare / restricted | ✓ | ✓ |
+| Native `mm`, `cm`, `m`, `in` & fractional `ft-in` input parser | Often US-inch centric | ✓ | ✓ |
+| Modeled geometry stays standard editable Groups if subscription ends | Often converts/locks dynamic edits | ✓ Always editable | ✓ Always editable |
+| Includes UV Align Pro ($15) & Scene Tags Pro ($19) with one key | Sold separately | ✓ Included | Upgradable anytime |
+| 10-language local UI + live geometry preview bar before build | English-only / manual trial-and-error | ✓ 10 locales + instant preview | ✓ 10 locales |
+| 7-day offline license grace for studio laptops on site visits | Often requires constant online check | ✓ | ✓ |
+
+### 3D Suite FAQ
+- **Q: Which versions of SketchUp and operating systems are supported?**
+  A: All three extensions are written in clean Ruby 3.2-compatible code targeting SketchUp 2017 through SketchUp 2027 on both Windows and macOS, with native support for both metric ( mm, cm, m ) and imperial ( in, fractional ft-in ) templates.
+- **Q: How does the 14-day Pro trial work, and do I need a credit card?**
+  A: No credit card or account is required. Your 14-day full Pro trial starts automatically the first time you open the extension inside SketchUp. After 14 days, if you choose not to upgrade, the extension switches smoothly to its permanent Free Core tier and every wall, stair, opening, UV map, and Scene state you already created stays 100% editable.
+- **Q: Does one Lark ArchKit Pro membership really unlock Lark UV Align Pro and Lark Scene Tags Pro?**
+  A: Yes. Paying $9/month or $90/year for Lark ArchKit Pro gives you a single Gumroad license key that activates Pro features across Lark ArchKit, Lark UV Align ($15 value), and Lark Scene Tags ($19 value) — saving over 60% compared to $232/year in separate architectural plugins. Prefer one-time tools only? You can buy Lark UV Align ($15) or Lark Scene Tags ($19) standalone with zero subscription.
+- **Q: When can I download the.rbz installers and purchase a license?**
+  A: The suite is currently in Early Preview while we complete final interactive viewport QA inside SketchUp. Email addbotaitoday@gmail.com to receive an instant notification the moment.rbz downloads and checkout go live.

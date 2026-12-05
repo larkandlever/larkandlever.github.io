@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SaaS Runway, Burn Multiple &amp; Default Alive Calculator: Free, Private</title>
+<meta name="description" content="Calculate SaaS cash runway, Burn Multiple, and Paul Graham Default Alive vs Default Dead status 100% locally in your browser. Zero sign-up.">
+<meta name="google-site-verification" content="JBgYGLFw18FIlZG-OkFaiZWnFIVvpd8NfPE5LRxWTcI">
+<link rel="canonical" href="https://larkandlever.github.io/tools/saas-runway-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://larkandlever.github.io/tools/saas-runway-calculator/">
+<link rel="alternate" hreflang="en" href="https://larkandlever.github.io/tools/saas-runway-calculator/">
+<link rel="alternate" hreflang="es" href="https://larkandlever.github.io/tools/saas-runway-calculator/?lang=es">
+<link rel="alternate" hreflang="pt-BR" href="https://larkandlever.github.io/tools/saas-runway-calculator/?lang=pt-BR">
+<link rel="alternate" hreflang="de" href="https://larkandlever.github.io/tools/saas-runway-calculator/?lang=de">
+<link rel="alternate" hreflang="fr" href="https://larkandlever.github.io/tools/saas-runway-calculator/?lang=fr">
+<link rel="alternate" hreflang="ja" href="https://larkandlever.github.io/tools/saas-runway-calculator/?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://larkandlever.github.io/tools/saas-runway-calculator/?lang=ko">
+<link rel="alternate" hreflang="zh-CN" href="https://larkandlever.github.io/tools/saas-runway-calculator/?lang=zh-CN">
+<link rel="alternate" hreflang="zh-TW" href="https://larkandlever.github.io/tools/saas-runway-calculator/?lang=zh-TW">
+<link rel="alternate" hreflang="vi" href="https://larkandlever.github.io/tools/saas-runway-calculator/?lang=vi">
+<link rel="alternate" type="text/plain" title="Lark &amp; Lever LLM Context" href="https://larkandlever.github.io/llms.txt">
+<link rel="alternate" type="application/rss+xml" title="Lark &amp; Lever Feed" href="https://larkandlever.github.io/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lark &amp; Lever">
+<meta property="og:title" content="SaaS Runway, Burn Multiple &amp; Default Alive Calculator: Free, Private">
+<meta property="og:description" content="Calculate SaaS cash runway, Burn Multiple, and Paul Graham Default Alive vs Default Dead status 100% locally in your browser. Zero sign-up.">
+<meta property="og:url" content="https://larkandlever.github.io/tools/saas-runway-calculator/">
+<meta property="og:image" content="https://larkandlever.github.io/assets/og-brand-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/logo-180.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Lark SaaS Runway, Burn Multiple & Default Alive Calculator","applicationCategory":"BusinessApplication","operatingSystem":"Any (Web Browser)","url":"https://larkandlever.github.io/tools/saas-runway-calculator/","image":"https://larkandlever.github.io/assets/og-brand-1200x630.png","description":"Free client-side SaaS financial calculator computing cash runway, Burn Multiple, and Default Alive vs. Default Dead status with zero data uploads.","offers":{"@type":"Offer","name":"Free Web Utility","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://larkandlever.github.io/tools/saas-runway-calculator/"},"publisher":{"@type":"Organization","name":"Lark & Lever","url":"https://larkandlever.github.io"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is the SaaS Burn Multiple calculated in this tool?","acceptedAnswer":{"@type":"Answer","text":"Burn Multiple divides your current monthly net cash burn by your annualized net new ARR added per month ( Monthly Net New MRR × 12 ). Because ARR is already an annualized run-rate metric, this ratio matches quarterly and annual Burn Multiple math identically."}},{"@type":"Question","name":"What is the difference between Static Runway and Projected Dynamic Runway?","acceptedAnswer":{"@type":"Answer","text":"Static runway assumes zero MRR growth ( Cash ÷ Current Monthly Net Burn ). Dynamic runway compounds your monthly net MRR growth and gross margin month by month to find either the exact cash-out month or the month you reach cash-flow profitability."}},{"@type":"Question","name":"Does this calculator upload my cash balance or MRR numbers to any server?","acceptedAnswer":{"@type":"Answer","text":"No. Every calculation runs 100% locally in your browser using plain client-side JavaScript with zero network requests, zero cookies, and zero analytics."}},{"@type":"Question","name":"When should I upgrade from this free calculator to Lark SaaS Runway Kit ($12) or Lark Dev Vault ($9)?","acceptedAnswer":{"@type":"Answer","text":"Use Lark SaaS Runway Kit ($12 once) when you need a 5-tab Excel or Google Sheets model separating new MRR, expansion MRR, logo churn, Blended CAC payback, and Month-13 hiring step-ups. Choose Lark Dev Vault ($9 once on Payhip or Gumroad) for Obsidian engineering templates plus a 4-tab indie revenue and tax tracker, or grab the $0 Engineering ADR Starter first."}}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/"><img src="/assets/brand-logo.svg" alt="Lark &amp; Lever" width="84" height="84">Lark &amp; Lever</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu"><span class="nav-toggle-bars" aria-hidden="true"></span><span>Menu</span></button><nav id="site-nav" class="nav-bar" aria-label="Primary"><details class="nav-dd nav-dd--mega"><summary class="nav-trigger">Products <span class="nav-caret" aria-hidden="true">▾</span></summary><div class="nav-panel nav-mega"><div class="nav-mega-grid"><div class="nav-col"><div class="nav-col-head"><span>Privacy &amp; Security</span><small>Browser extensions</small></div><a class="nav-item" href="/cookie-sweep/"><img class="nav-ico" src="/assets/cookie-sweep-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Cookie Sweep<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Clear tracking cookies on tab close</span></span></a><a class="nav-item" href="/paste-guard/"><img class="nav-ico" src="/assets/paste-guard-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Paste Guard<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Hide passwords, emails &amp; keys in AI chats</span></span></a><a class="nav-item" href="/privacy-possum/"><img class="nav-ico" src="/assets/privacy-possum-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark CleanLinks<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Block trackers &amp; strip URL params</span></span></a><a class="nav-item" href="/pagezap/"><img class="nav-ico" src="/assets/pagezap-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark PageZap<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">1-click overlay &amp; element zapper</span></span></a></div><div class="nav-col"><div class="nav-col-head"><span>Developer &amp; Web</span><small>Browser extensions</small></div><a class="nav-item" href="/markdown-clipper/"><img class="nav-ico" src="/assets/markdown-clipper-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Markdown Clipper<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Clip articles, tables &amp; code to Markdown</span></span></a><a class="nav-item" href="/formpilot-qa/"><img class="nav-ico" src="/assets/formpilot-qa-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark FormPilot QA<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">1-click React/Vue/Angular QA filler</span></span></a></div><div class="nav-col"><div class="nav-col-head"><span>Apps &amp; Kits</span><small>Desktop, PWA &amp; templates</small></div><a class="nav-item" href="/netshield/"><img class="nav-ico" src="/assets/netshield-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark NetShield<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Windows local DNS &amp; DoH shield</span></span></a><a class="nav-item" href="/ambient-focus/"><img class="nav-ico" src="/assets/ambient-focus-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Ambient Focus<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Offline Pomodoro &amp; soundscape PWA</span></span></a><a class="nav-item" href="/dev-vault/"><img class="nav-ico" src="/assets/dev-vault-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Dev Vault<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Obsidian vault, templates &amp; tracker</span></span></a><a class="nav-item" href="/saas-runway-kit/"><img class="nav-ico" src="/assets/saas-runway-kit-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark SaaS Runway Kit<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">5-tab MRR, LTV/CAC &amp; runway model</span></span></a></div></div><div class="nav-panel-foot"><span>10 privacy-first tools &amp; kits</span><a href="/#products">Browse full catalog →</a><a class="nav-preview-pill" href="/sketchup/">3D Design Suite (Early Preview) →</a></div></div></details><details class="nav-dd has-active"><summary class="nav-trigger">Free Tools <span class="nav-caret" aria-hidden="true">▾</span></summary><div class="nav-panel nav-panel--sm"><a class="nav-item" href="/tools/html-to-markdown/"><span class="nav-mono" aria-hidden="true">MD</span><span class="nav-item-body"><span class="nav-item-title">HTML &amp; Rich Text → Markdown</span><span class="nav-item-desc">Convert Google Docs, Word or HTML to GFM</span></span></a><a class="nav-item" href="/tools/pii-redactor/"><span class="nav-mono" aria-hidden="true">PII</span><span class="nav-item-body"><span class="nav-item-title">AI Prompt Secret &amp; PII Redactor</span><span class="nav-item-desc">Scrub keys, JWTs, emails &amp; IPs locally</span></span></a><a class="nav-item" href="/tools/url-cleaner/"><span class="nav-mono" aria-hidden="true">URL</span><span class="nav-item-body"><span class="nav-item-title">Tracking Link &amp; UTM Cleaner</span><span class="nav-item-desc">Strip fbclid, gclid, utm_* &amp; email tags</span></span></a><a class="nav-item" href="/tools/saas-runway-calculator/" aria-current="page"><span class="nav-mono" aria-hidden="true">RW</span><span class="nav-item-body"><span class="nav-item-title">SaaS Runway &amp; Burn Calculator</span><span class="nav-item-desc">Burn Multiple, Default Alive &amp; cash runway</span></span></a><a class="nav-item" href="/ambient-focus/app/"><span class="nav-mono" aria-hidden="true">AF</span><span class="nav-item-body"><span class="nav-item-title">Ambient Focus Web App</span><span class="nav-item-desc">Launch offline Pomodoro &amp; soundscape mixer</span></span></a><div class="nav-panel-foot"><span>100% client-side</span><a href="/#free-tools">All free tools →</a></div></div></details><details class="nav-dd nav-dd--guides"><summary class="nav-trigger">MV3 Guides <span class="nav-caret" aria-hidden="true">▾</span></summary><div class="nav-panel nav-panel--md"><div class="nav-guides-grid"><a class="nav-item nav-item--compact" href="/alternatives/markdownload-alternative/"><span class="nav-item-body"><span class="nav-item-title">MarkDownload Alternative</span><span class="nav-item-desc">MV3 web clipper comparison</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/cookie-autodelete-alternative/"><span class="nav-item-body"><span class="nav-item-title">Cookie AutoDelete Alternative</span><span class="nav-item-desc">Migrate Expressions.json to MV3</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/ai-chat-secret-scrubber-alternative/"><span class="nav-item-body"><span class="nav-item-title">AI Chat Secret Scrubber Alternative</span><span class="nav-item-desc">Local prompt PII &amp; API key redaction</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/privacy-possum-alternative/"><span class="nav-item-body"><span class="nav-item-title">Privacy Possum Alternative</span><span class="nav-item-desc">MV3 tracker &amp; ETag defense</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/clearurls-alternative/"><span class="nav-item-body"><span class="nav-item-title">ClearURLs Alternative</span><span class="nav-item-desc">Strip tracking URLs in MV3</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/fake-filler-alternative/"><span class="nav-item-body"><span class="nav-item-title">Fake Filler Alternative</span><span class="nav-item-desc">React/Vue QA form filler + JSON import</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/behind-the-overlay-alternative/"><span class="nav-item-body"><span class="nav-item-title">Behind The Overlay Alternative</span><span class="nav-item-desc">1-click modal &amp; scroll unlocker in MV3</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/windows-dns-adblocker-alternative/"><span class="nav-item-body"><span class="nav-item-title">Windows DNS Adblocker Alternative</span><span class="nav-item-desc">System-wide local DNS &amp; DoH vs Pi-hole/MV3</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/sketchup-wall-opening-plugins-alternative/"><span class="nav-item-body"><span class="nav-item-title">SketchUp Plugins Alternative</span><span class="nav-item-desc">Metric walls, stairs, UVs &amp; Tags vs $232/yr suites</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/sketchup-uv-texture-alignment-alternative/"><span class="nav-item-body"><span class="nav-item-title">SketchUp UV Align Alternative</span><span class="nav-item-desc">1-click wood grain, plank scale &amp; nested Group UVs</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/sketchup-scene-tag-manager-alternative/"><span class="nav-item-body"><span class="nav-item-title">SketchUp Scene Tags Alternative</span><span class="nav-item-desc">Live Scene × Tag matrix, duplicate audit &amp; JSON snapshots</span></span></a></div><div class="nav-panel-foot"><span>Migration &amp; comparison guides</span><a href="/#guides">View all guides →</a></div></div></details></nav>
+  <div class="hub-lang-wrap"><select id="hub-lang-select" class="hub-lang-select" aria-label="Language"></select></div>
+</div></header>
+<main class="wrap">
+<section class="tool">
+  <h1>SaaS Runway &amp; Burn Multiple Calculator</h1>
+  <p class="lead">Check your cash runway, Burn Multiple, and Default Alive vs. Default Dead status in 15 seconds. Every number stays inside your browser with zero sign-up.</p>
+
+  <div class="toolbar">
+    <label><input type="checkbox" id="rc-stress"> Downside stress test (0.75x net growth, +10% monthly expenses)</label>
+  </div>
+
+  <div class="calc-grid">
+    <div class="calc-fields">
+      <div class="calc-field">
+        <label for="rc-cash"><span id="lbl-rc-cash">Cash in bank ($ USD)</span></label>
+        <input type="number" id="rc-cash" min="0" step="1000" value="120000">
+      </div>
+      <div class="calc-field">
+        <label for="rc-mrr"><span id="lbl-rc-mrr">Current MRR ($ USD / mo)</span></label>
+        <input type="number" id="rc-mrr" min="0" step="100" value="8500">
+      </div>
+      <div class="calc-field">
+        <label for="rc-gm"><span id="lbl-rc-gm">Gross margin (%)</span></label>
+        <input type="number" id="rc-gm" min="0" max="100" step="1" value="82">
+      </div>
+      <div class="calc-field">
+        <label for="rc-opex"><span id="lbl-rc-opex">Monthly operating expenses ($ USD / mo)</span></label>
+        <input type="number" id="rc-opex" min="0" step="100" value="14500">
+      </div>
+      <div class="calc-field">
+        <label for="rc-growth"><span id="lbl-rc-growth">Monthly compound net MRR growth (%)</span></label>
+        <input type="number" id="rc-growth" min="-90" max="200" step="0.5" value="8">
+      </div>
+      <div class="actions">
+        <button id="rc-calc" class="primary" type="button">Calculate runway</button>
+        <button id="rc-sample" type="button">Load sample</button>
+        <button id="rc-reset" type="button">Reset</button>
+      </div>
+    </div>
+
+    <div class="calc-results">
+      <div id="rc-verdict-box" class="verdict-banner is-alive" role="status" aria-live="polite">
+        <span id="rc-verdict-badge" class="verdict-badge">Default Alive</span>
+        <h2 id="rc-verdict-title" class="verdict-title">Reaches cash-flow break-even in Month 10</h2>
+        <p id="rc-verdict-sub">Minimum cash stays positive before gross profit covers operating costs.</p>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div id="lbl-kpi-runway" class="kpi-label">Projected cash runway</div>
+          <div id="rc-kpi-runway" class="kpi-val">Infinite</div>
+          <div id="rc-kpi-runway-sub" class="kpi-sub">Zero-growth baseline: 15.9 mo</div>
+        </div>
+        <div class="kpi-box">
+          <div id="lbl-kpi-burn-mult" class="kpi-label">Burn Multiple</div>
+          <div id="rc-kpi-burn-mult" class="kpi-val">0.92x</div>
+          <div id="rc-kpi-burn-sub" class="kpi-sub">Amazing (&lt; 1.0x)</div>
+        </div>
+        <div class="kpi-box">
+          <div id="lbl-kpi-net-burn" class="kpi-label">Current net burn / mo</div>
+          <div id="rc-kpi-net-burn" class="kpi-val">$7,530</div>
+          <div id="rc-kpi-gp-sub" class="kpi-sub">Gross profit: $6,970/mo</div>
+        </div>
+        <div class="kpi-box">
+          <div id="lbl-kpi-m12" class="kpi-label">Month-12 MRR forecast</div>
+          <div id="rc-kpi-m12" class="kpi-val">$21,404</div>
+          <div id="rc-kpi-m12-sub" class="kpi-sub">Month-12 cash: $91,682</div>
+        </div>
+      </div>
+
+      <div>
+        <label for="rc-out" id="lbl-rc-out" class="pane-label">Founder &amp; board summary (Markdown)</label>
+        <textarea id="rc-out" spellcheck="false" readonly></textarea>
+        <div class="actions">
+          <button id="rc-copy" class="primary" type="button">Copy summary</button>
+          <button id="rc-download" type="button">Download .md</button>
+          <span id="rc-stats" class="muted" aria-live="polite"></span>
+        </div>
+        <div id="rc-post-action" class="post-action" hidden aria-live="polite">
+          <div class="post-action-head">
+            <span id="rc-post-kicker" class="pill">Next step for your model</span>
+            <button type="button" id="rc-post-dismiss" class="post-action-dismiss" aria-label="Dismiss suggestion">×</button>
+          </div>
+          <h3 id="rc-post-title">Stress-test cohort churn, LTV/CAC &amp; hiring across 24 months</h3>
+          <p id="rc-post-desc">Single-rate calculators miss logo churn spikes and Month-13 hiring step-ups. Own the unlocked 5-tab Excel &amp; Google Sheets model in Lark SaaS Runway Kit ($12 once, 30-day money-back guarantee), pair it with Lark Dev Vault ($9 on Payhip or Gumroad), or start at $0 with 3 free engineering templates.</p>
+          <div class="post-action-btns">
+            <a class="btn primary" href="https://larkandlever.gumroad.com/l/lark-saas-runway-kit" rel="noopener">Get Lark SaaS Runway Kit: $12 one-time</a>
+            <a id="rc-post-vault" class="btn" href="https://payhip.com/b/DIBUs" rel="noopener">Lark Dev Vault: $9 (Payhip)</a>
+            <a id="rc-post-adr" class="btn" href="https://larkandlever.gumroad.com/l/engineering-adr-starter" rel="noopener">Free $0 ADR Starter</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="promo">
+  <h2>Go beyond a single growth rate: $0 starter to full 24-month workbook</h2>
+  <div class="grid3">
+    <div>
+      <h3>$0 Free · Engineering ADR Starter</h3>
+      <p>Download 3 clean Markdown + YAML engineering templates (Architecture Decision Record, Bug Root-Cause Log, and Weekly Ship Retro) to document product and pricing bets.</p>
+      <p><a class="btn" href="https://larkandlever.gumroad.com/l/engineering-adr-starter" rel="noopener">Download Free ($0 on Gumroad)</a></p>
+    </div>
+    <div>
+      <h3>$9 Once · Lark Dev Vault</h3>
+      <p>12 Obsidian YAML templates, conflict-free Git sync rules, and a 4-tab Excel &amp; Google Sheets Indie Project Cashflow + 15% Tax Reserve tracker. 30-day guarantee.</p>
+      <p><a class="btn" href="https://payhip.com/b/DIBUs" rel="noopener">Buy on Payhip ($9)</a> <a class="btn" href="https://larkandlever.gumroad.com/l/lark-dev-vault" rel="noopener">Gumroad ($9)</a></p>
+    </div>
+    <div>
+      <h3>$12 Once · Lark SaaS Runway Kit</h3>
+      <p>Macro-free 5-tab ECMA-376 workbook tracking MRR waterfall, cohort churn, NRR, Gross-Margin LTV/CAC, and 24-month Downside/Base/Upside runway + 4-page PDF guide.</p>
+      <p><a class="btn primary" href="https://larkandlever.gumroad.com/l/lark-saas-runway-kit" rel="noopener">Get Lark SaaS Runway Kit: $12 one-time</a> <a class="btn" href="/saas-runway-kit/">See 5 tabs →</a></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>How the SaaS metrics are calculated locally</h2>
+  <ul>
+    <li><strong>Burn Multiple (Craft Ventures formula):</strong> <code>Monthly Net Burn ÷ (Monthly Net New MRR × 12)</code>. Measures how many dollars of cash you burn to add $1 of net new ARR. Under <code>1.0x</code> is capital-efficient; above <code>2.0x</code> signals expensive growth.</li>
+    <li><strong>Default Alive vs. Default Dead (Paul Graham test):</strong> Simulates 120 months of compound net MRR growth multiplied by your Gross Margin against fixed monthly operating expenses. If gross profit covers expenses before cash reaches <code>$0</code>, you are Default Alive.</li>
+    <li><strong>Why Gross Margin matters:</strong> AI API tokens, cloud GPU/hosting costs, and payment gateway fees scale with revenue. Subtracting COGS first prevents overstating runway by 15% to 35%.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>FAQ</h2>
+  <details><summary>How is the SaaS Burn Multiple calculated in this tool?</summary><p>Burn Multiple divides your current monthly net cash burn by your annualized net new ARR added per month (<code>Monthly Net New MRR × 12</code>). Because ARR is already an annualized run-rate metric, this ratio matches quarterly and annual Burn Multiple math identically.</p></details>
+  <details><summary>What is the difference between Static Runway and Projected Dynamic Runway?</summary><p>Static runway assumes zero MRR growth (<code>Cash ÷ Current Monthly Net Burn</code>). Dynamic runway compounds your monthly net MRR growth and gross margin month by month to find either the exact cash-out month or the month you reach cash-flow profitability.</p></details>
+  <details><summary>Does this calculator upload my cash balance or MRR numbers to any server?</summary><p>No. Every calculation runs 100% locally in your browser using plain client-side JavaScript with zero network requests, zero cookies, and zero analytics.</p></details>
+  <details><summary>When should I upgrade from this free calculator to Lark SaaS Runway Kit ($12) or Lark Dev Vault ($9)?</summary><p>Use <a href="/saas-runway-kit/">Lark SaaS Runway Kit ($12 once)</a> when you need a 5-tab Excel or Google Sheets model separating new MRR, expansion MRR, logo churn, Blended CAC payback, and Month-13 hiring step-ups. Choose <a href="/dev-vault/">Lark Dev Vault ($9 once on Payhip or Gumroad)</a> for Obsidian engineering templates plus a 4-tab indie revenue and tax tracker, or grab the <a href="https://larkandlever.gumroad.com/l/engineering-adr-starter" rel="noopener">$0 Engineering ADR Starter</a> first.</p></details>
+</section>
+
+<section class="hub-eco-wrap" aria-label="Ecosystem and reviews"><div class="hub-upgrade-bar"><div><h2>Model cohort churn, LTV/CAC &amp; 24-month cash scenarios in Excel or Sheets</h2><p>Download Lark SaaS Runway Kit ($12 once, 30-day money-back guarantee) for a macro-free 5-tab workbook, 4-page PDF handbook, and 3 founder checklists.</p></div><div class="hub-eco-btns"><a class="btn primary" href="https://larkandlever.gumroad.com/l/lark-saas-runway-kit" rel="noopener">Get Lark SaaS Runway Kit: $12 one-time</a><a class="btn" href="https://larkandlever.gumroad.com/l/engineering-adr-starter" rel="noopener">Free $0 ADR Starter</a><a class="btn" href="/saas-runway-kit/">Learn more →</a></div></div><div class="hub-pair-sec"><h2>Pairs Perfectly With — More from Lark &amp; Lever</h2><div class="hub-pair-grid"><a class="hub-pair-card" href="/dev-vault/"><div class="hub-pair-head"><strong>Lark Dev Vault</strong><span class="hub-pair-badge">$9 Kit</span></div><p>Obsidian engineering vault, 12 YAML templates, Git sync config &amp; Excel tracker.</p></a><a class="hub-pair-card" href="/ambient-focus/"><div class="hub-pair-head"><strong>Lark Ambient Focus</strong><span class="hub-pair-badge">Free + Pro</span></div><p>100% offline Pomodoro timer, Web Audio soundscapes &amp; 4K ambient loops.</p></a><a class="hub-pair-card" href="/markdown-clipper/"><div class="hub-pair-head"><strong>Lark Markdown Clipper</strong><span class="hub-pair-badge">Free + Pro</span></div><p>Clip any web page, table or selection into clean AI-ready Markdown in 1 click.</p></a></div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+  <span>© 2026 Lark &amp; Lever: Small tools. Real leverage.</span>
+  <span><a href="https://www.youtube.com/channel/UC7HjyVNC0kjAL9OeBEsuv7g" rel="noopener" target="_blank">YouTube</a> · <a href="mailto:addbotaitoday@gmail.com">Contact</a> · <a href="/markdown-clipper/privacy.html">Privacy</a> · <a href="/llms.txt">llms.txt</a></span>
+</div></footer>
+<script src="/assets/hub-i18n.js" defer></script>
+<script src="/assets/nav.js" defer></script>
+<script src="/assets/saas-runway-calculator.js" defer></script>
+</body>
+</html>

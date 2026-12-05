@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0d1411">
+  <title data-i18n="pageTitle">Lark Ambient Focus — Deep Work Timer &amp; Offline Soundscapes</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./lark-growth.css">
+</head>
+<body>
+  <div class="backdrop">
+    <video id="bg-loop" class="bg-video" autoplay loop muted playsinline src="./assets/starter-loop.mp4"></video>
+    <canvas id="bg-canvas" class="bg-canvas"></canvas>
+    <div class="scrim"></div>
+  </div>
+
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="./assets/icon-192.png" alt="Lark Ambient Focus" width="32" height="32" class="brand-icon">
+        <div>
+          <h1 data-i18n="appName">Lark Ambient Focus</h1>
+          <p class="subtitle" data-i18n="subtitle">100% Offline Deep Work · Procedural Audio · 4K Loops</p>
+        </div>
+      </div>
+      <div class="top-badges">
+        <select id="ll-lang-select" class="ll-lang-select" data-i18n-aria="langAria" aria-label="Language"></select>
+        <span id="pro-badge" class="badge" data-i18n="freeBadge">Free Edition</span>
+        <button id="btn-suite-modal" class="btn ghost" type="button" data-i18n="suiteBtn">✦ Lark Suite</button>
+        <button id="btn-install" class="btn ghost hidden" type="button" data-i18n="installBtn">Install App</button>
+        <button id="btn-pro-modal" class="btn accent" type="button" data-i18n="unlockProBtn">Unlock Pro ($9)</button>
+      </div>
+    </header>
+
+    <section class="grid">
+      <article class="card timer-card">
+        <div class="presets" role="group" data-i18n-aria="presetsAria" aria-label="Focus presets">
+          <button class="chip active" data-focus="25" data-break="5" type="button" data-i18n="preset25">25 / 5 Classic</button>
+          <button class="chip" data-focus="50" data-break="10" type="button" data-i18n="preset50">50 / 10 Deep Work</button>
+          <button class="chip" data-focus="90" data-break="20" type="button" data-i18n="preset90">90 / 20 Ultradian</button>
+          <button class="chip" id="btn-custom-preset" type="button" data-i18n="presetCustom">Custom (Pro)</button>
+        </div>
+
+        <div class="phase-label" id="phase-label">FOCUS SESSION</div>
+        <div class="clock" id="clock">25:00</div>
+
+        <div class="timer-actions">
+          <button id="btn-start" class="btn primary lg" type="button">Start Focus</button>
+          <button id="btn-reset" class="btn lg" type="button" data-i18n="btnReset">Reset</button>
+          <button id="btn-skip" class="btn lg" type="button" data-i18n="btnSwitch">Switch Phase</button>
+        </div>
+
+        <div class="stats-row">
+          <div><span class="stat-num" id="stat-sessions">0</span><span class="stat-lbl" data-i18n="statSessions">Sessions Today</span></div>
+          <div><span class="stat-num" id="stat-minutes">0m</span><span class="stat-lbl" data-i18n="statMinutes">Focused Time</span></div>
+          <div><button id="btn-export-csv" class="btn sm" type="button" data-i18n="btnExportCsv">Export CSV</button></div>
+        </div>
+      </article>
+
+      <article class="card mixer-card">
+        <div class="card-head">
+          <h2 data-i18n="mixerHeading">Offline Soundscape Mixer</h2>
+          <button id="btn-audio-master" class="btn sm" type="button" data-i18n="audioOff">Audio: Off</button>
+        </div>
+        <p class="hint" data-i18n="mixerHint">Synthesized locally via Web Audio API — zero streaming bandwidth, works offline.</p>
+
+        <div class="sliders">
+          <label class="slider-row">
+            <span data-i18n="brownNoise">Warm Brown Noise</span>
+            <input id="vol-brown" type="range" min="0" max="100" value="45">
+            <output id="out-brown">45%</output>
+          </label>
+          <label class="slider-row">
+            <span data-i18n="rainFilter">Gentle Rain Filter</span>
+            <input id="vol-rain" type="range" min="0" max="100" value="35">
+            <output id="out-rain">35%</output>
+          </label>
+          <label class="slider-row">
+            <span data-i18n="binauralDrone">Alpha Binaural Drone (10 Hz)</span>
+            <input id="vol-binaural" type="range" min="0" max="100" value="20">
+            <output id="out-binaural">20%</output>
+          </label>
+        </div>
+
+        <div class="divider"></div>
+        <div class="card-head">
+          <h3 data-i18n="backdropHeading">4K Visual Backdrop</h3>
+          <label class="btn sm file-btn">
+            <span data-i18n="loadVideoBtn">Load Veo 3 / MP4 Loop</span>
+            <input id="input-video" type="file" accept="video/mp4,video/webm,image/*" hidden>
+          </label>
+        </div>
+        <p class="hint" data-i18n="backdropHint">Includes built-in seamless ambient loop. Load any 4K clip from Lark Media Studio.</p>
+      </article>
+    </section>
+
+    <section id="af-growth-slot" class="af-growth-wrap"></section>
+
+    <footer class="foot">
+      <span data-i18n="footerCopy">Lark &amp; Lever · Zero telemetry · Runs offline</span>
+      <a href="./privacy.html" target="_blank" rel="noopener" data-i18n="privacyLink">Privacy Policy</a>
+    </footer>
+  </main>
+
+  <dialog id="pro-dialog" class="modal">
+    <form id="pro-form" class="modal-form">
+      <h3 data-i18n="proDialogTitle">Activate Lark Ambient Focus Pro ($9)</h3>
+      <p class="hint" data-i18n="proDialogHint">Unlocks custom timer durations, Gamma 40 Hz focus mode, and unlimited custom 4K video backdrop presets.</p>
+      <label>
+        <span data-i18n="licenseLabel">Gumroad License Key</span>
+        <input id="license-key" type="text" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" required>
+      </label>
+      <div id="license-msg" class="hint"></div>
+      <div class="modal-actions">
+        <a class="btn ghost" href="https://larkandlever.gumroad.com/l/lark-ambient-focus-pro" target="_blank" rel="noopener" data-i18n="getLicenseBtn">Get License Key ($9)</a>
+        <button id="btn-close-pro" class="btn" type="button" data-i18n="closeBtn">Close</button>
+        <button class="btn primary" type="submit" data-i18n="verifyBtn">Verify Key</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="suite-dialog" class="modal modal-wide">
+    <div class="modal-form">
+      <div class="card-head">
+        <h3 data-i18n="suiteDialogTitle">Lark &amp; Lever Ecosystem</h3>
+        <button id="btn-close-suite" class="btn sm" type="button" data-i18n="closeBtn">Close</button>
+      </div>
+      <div id="suite-dialog-body"></div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

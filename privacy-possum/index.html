@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lark CleanLinks: Block Trackers, Strip URL Junk &amp; Stop Fingerprinting (MV3)</title>
+<meta name="description" content="Manifest V3 replacement for Privacy Possum and ClearURLs on Chrome, Firefox, and Edge. Clean tracking junk from shared links, block 40+ trackers, stop ETag supercookies, and shield browser fingerprints 100% locally.">
+<meta name="google-site-verification" content="JBgYGLFw18FIlZG-OkFaiZWnFIVvpd8NfPE5LRxWTcI">
+<link rel="canonical" href="https://larkandlever.github.io/privacy-possum/">
+<link rel="alternate" hreflang="x-default" href="https://larkandlever.github.io/privacy-possum/">
+<link rel="alternate" hreflang="en" href="https://larkandlever.github.io/privacy-possum/">
+<link rel="alternate" hreflang="es" href="https://larkandlever.github.io/privacy-possum/?lang=es">
+<link rel="alternate" hreflang="pt-BR" href="https://larkandlever.github.io/privacy-possum/?lang=pt-BR">
+<link rel="alternate" hreflang="de" href="https://larkandlever.github.io/privacy-possum/?lang=de">
+<link rel="alternate" hreflang="fr" href="https://larkandlever.github.io/privacy-possum/?lang=fr">
+<link rel="alternate" hreflang="ja" href="https://larkandlever.github.io/privacy-possum/?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://larkandlever.github.io/privacy-possum/?lang=ko">
+<link rel="alternate" hreflang="zh-CN" href="https://larkandlever.github.io/privacy-possum/?lang=zh-CN">
+<link rel="alternate" hreflang="zh-TW" href="https://larkandlever.github.io/privacy-possum/?lang=zh-TW">
+<link rel="alternate" hreflang="vi" href="https://larkandlever.github.io/privacy-possum/?lang=vi">
+<link rel="alternate" type="text/plain" title="Lark &amp; Lever LLM Context" href="https://larkandlever.github.io/llms.txt">
+<link rel="alternate" type="application/rss+xml" title="Lark &amp; Lever Feed" href="https://larkandlever.github.io/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lark &amp; Lever">
+<meta property="og:title" content="Lark CleanLinks: Block Trackers, Strip URL Junk &amp; Stop Fingerprinting (MV3)">
+<meta property="og:description" content="Manifest V3 replacement for Privacy Possum and ClearURLs on Chrome, Firefox, and Edge. Clean tracking junk from shared links, block 40+ trackers, stop ETag supercookies, and shield browser fingerprints 100% locally.">
+<meta property="og:url" content="https://larkandlever.github.io/privacy-possum/">
+<meta property="og:image" content="https://larkandlever.github.io/assets/media/pp-screenshot-1-tracker-shield-1280x800.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/logo-180.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Lark CleanLinks","applicationCategory":"SecurityApplication","operatingSystem":"Chrome, Firefox, Microsoft Edge","url":"https://larkandlever.github.io/privacy-possum/","image":"https://larkandlever.github.io/assets/media/pp-screenshot-1-tracker-shield-1280x800.png","description":"ClearURLs alternative for Manifest V3: strip URL tracking params (fbclid, gclid, utm_*), block commercial trackers, stop third-party ETag supercookies, and falsify fingerprints locally.","brand":{"@type":"Brand","name":"Lark & Lever"},"offers":[{"@type":"Offer","name":"Free Edition","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://larkandlever.github.io/privacy-possum/"},{"@type":"Offer","name":"Pro (One-Time, 30-Day Money-Back Guarantee)","price":"5","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://larkandlever.gumroad.com/l/privacy-possum-pro"}],"publisher":{"@type":"Organization","name":"Lark & Lever","url":"https://larkandlever.github.io"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does fingerprint falsification break sites like online banking or design tools?","acceptedAnswer":{"@type":"Answer","text":"Canvas noise only perturbs an offscreen copy during fingerprint extraction ( toDataURL, toBlob, getImageData ), keeping visible graphics crisp. And if any web app needs raw hardware behavior, click Pause on this site in the toolbar popup to bypass all four defense layers for that host."}},{"@type":"Question","name":"Does stripping tracking parameters break normal site links or search queries?","acceptedAnswer":{"@type":"Answer","text":"No. Only known commercial tracking tags ( fbclid, gclid, utm_*, etc.) are removed. Functional query parameters like?id=,?q=,?page=, and hash anchors stay intact."}},{"@type":"Question","name":"Does Lark CleanLinks pair well with Lark Cookie Sweep?","acceptedAnswer":{"@type":"Answer","text":"Yes. Lark CleanLinks blocks commercial trackers, strips tracking URLs/ETags, and shields fingerprints in real time, while Lark Cookie Sweep deletes unused first-party and partitioned cookies the moment you close a tab."}},{"@type":"Question","name":"Is Pro a one-time $5 payment, and what is the refund policy?","acceptedAnswer":{"@type":"Answer","text":"Yes. Core tracker blocking, 33+ URL parameter rules, ETag stripping, and fingerprint noise are free forever. Lark CleanLinks Pro is a $5 one-time purchase with zero monthly fees and a 30-day money-back guarantee via addbotaitoday@gmail.com."}}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/"><img src="/assets/brand-logo.svg" alt="Lark &amp; Lever" width="84" height="84">Lark &amp; Lever</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu"><span class="nav-toggle-bars" aria-hidden="true"></span><span>Menu</span></button><nav id="site-nav" class="nav-bar" aria-label="Primary"><details class="nav-dd nav-dd--mega has-active"><summary class="nav-trigger">Products <span class="nav-caret" aria-hidden="true">▾</span></summary><div class="nav-panel nav-mega"><div class="nav-mega-grid"><div class="nav-col"><div class="nav-col-head"><span>Privacy &amp; Security</span><small>Browser extensions</small></div><a class="nav-item" href="/cookie-sweep/"><img class="nav-ico" src="/assets/cookie-sweep-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Cookie Sweep<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Clear tracking cookies on tab close</span></span></a><a class="nav-item" href="/paste-guard/"><img class="nav-ico" src="/assets/paste-guard-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Paste Guard<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Hide passwords, emails &amp; keys in AI chats</span></span></a><a class="nav-item" href="/privacy-possum/" aria-current="page"><img class="nav-ico" src="/assets/privacy-possum-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark CleanLinks<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Block trackers &amp; strip URL params</span></span></a><a class="nav-item" href="/pagezap/"><img class="nav-ico" src="/assets/pagezap-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark PageZap<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">1-click overlay &amp; element zapper</span></span></a></div><div class="nav-col"><div class="nav-col-head"><span>Developer &amp; Web</span><small>Browser extensions</small></div><a class="nav-item" href="/markdown-clipper/"><img class="nav-ico" src="/assets/markdown-clipper-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Markdown Clipper<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Clip articles, tables &amp; code to Markdown</span></span></a><a class="nav-item" href="/formpilot-qa/"><img class="nav-ico" src="/assets/formpilot-qa-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark FormPilot QA<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">1-click React/Vue/Angular QA filler</span></span></a></div><div class="nav-col"><div class="nav-col-head"><span>Apps &amp; Kits</span><small>Desktop, PWA &amp; templates</small></div><a class="nav-item" href="/netshield/"><img class="nav-ico" src="/assets/netshield-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark NetShield<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Windows local DNS &amp; DoH shield</span></span></a><a class="nav-item" href="/ambient-focus/"><img class="nav-ico" src="/assets/ambient-focus-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Ambient Focus<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Offline Pomodoro &amp; soundscape PWA</span></span></a><a class="nav-item" href="/dev-vault/"><img class="nav-ico" src="/assets/dev-vault-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark Dev Vault<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">Obsidian vault, templates &amp; tracker</span></span></a><a class="nav-item" href="/saas-runway-kit/"><img class="nav-ico" src="/assets/saas-runway-kit-128.png" width="24" height="24" alt=""><span class="nav-item-body"><span class="nav-item-title">Lark SaaS Runway Kit<span class="nav-live" title="Available now">Live</span></span><span class="nav-item-desc">5-tab MRR, LTV/CAC &amp; runway model</span></span></a></div></div><div class="nav-panel-foot"><span>10 privacy-first tools &amp; kits</span><a href="/#products">Browse full catalog →</a><a class="nav-preview-pill" href="/sketchup/">3D Design Suite (Early Preview) →</a></div></div></details><details class="nav-dd"><summary class="nav-trigger">Free Tools <span class="nav-caret" aria-hidden="true">▾</span></summary><div class="nav-panel nav-panel--sm"><a class="nav-item" href="/tools/html-to-markdown/"><span class="nav-mono" aria-hidden="true">MD</span><span class="nav-item-body"><span class="nav-item-title">HTML &amp; Rich Text → Markdown</span><span class="nav-item-desc">Convert Google Docs, Word or HTML to GFM</span></span></a><a class="nav-item" href="/tools/pii-redactor/"><span class="nav-mono" aria-hidden="true">PII</span><span class="nav-item-body"><span class="nav-item-title">AI Prompt Secret &amp; PII Redactor</span><span class="nav-item-desc">Scrub keys, JWTs, emails &amp; IPs locally</span></span></a><a class="nav-item" href="/tools/url-cleaner/"><span class="nav-mono" aria-hidden="true">URL</span><span class="nav-item-body"><span class="nav-item-title">Tracking Link &amp; UTM Cleaner</span><span class="nav-item-desc">Strip fbclid, gclid, utm_* &amp; email tags</span></span></a><a class="nav-item" href="/tools/saas-runway-calculator/"><span class="nav-mono" aria-hidden="true">RW</span><span class="nav-item-body"><span class="nav-item-title">SaaS Runway &amp; Burn Calculator</span><span class="nav-item-desc">Burn Multiple, Default Alive &amp; cash runway</span></span></a><a class="nav-item" href="/ambient-focus/app/"><span class="nav-mono" aria-hidden="true">AF</span><span class="nav-item-body"><span class="nav-item-title">Ambient Focus Web App</span><span class="nav-item-desc">Launch offline Pomodoro &amp; soundscape mixer</span></span></a><div class="nav-panel-foot"><span>100% client-side</span><a href="/#free-tools">All free tools →</a></div></div></details><details class="nav-dd nav-dd--guides"><summary class="nav-trigger">MV3 Guides <span class="nav-caret" aria-hidden="true">▾</span></summary><div class="nav-panel nav-panel--md"><div class="nav-guides-grid"><a class="nav-item nav-item--compact" href="/alternatives/markdownload-alternative/"><span class="nav-item-body"><span class="nav-item-title">MarkDownload Alternative</span><span class="nav-item-desc">MV3 web clipper comparison</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/cookie-autodelete-alternative/"><span class="nav-item-body"><span class="nav-item-title">Cookie AutoDelete Alternative</span><span class="nav-item-desc">Migrate Expressions.json to MV3</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/ai-chat-secret-scrubber-alternative/"><span class="nav-item-body"><span class="nav-item-title">AI Chat Secret Scrubber Alternative</span><span class="nav-item-desc">Local prompt PII &amp; API key redaction</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/privacy-possum-alternative/"><span class="nav-item-body"><span class="nav-item-title">Privacy Possum Alternative</span><span class="nav-item-desc">MV3 tracker &amp; ETag defense</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/clearurls-alternative/"><span class="nav-item-body"><span class="nav-item-title">ClearURLs Alternative</span><span class="nav-item-desc">Strip tracking URLs in MV3</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/fake-filler-alternative/"><span class="nav-item-body"><span class="nav-item-title">Fake Filler Alternative</span><span class="nav-item-desc">React/Vue QA form filler + JSON import</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/behind-the-overlay-alternative/"><span class="nav-item-body"><span class="nav-item-title">Behind The Overlay Alternative</span><span class="nav-item-desc">1-click modal &amp; scroll unlocker in MV3</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/windows-dns-adblocker-alternative/"><span class="nav-item-body"><span class="nav-item-title">Windows DNS Adblocker Alternative</span><span class="nav-item-desc">System-wide local DNS &amp; DoH vs Pi-hole/MV3</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/sketchup-wall-opening-plugins-alternative/"><span class="nav-item-body"><span class="nav-item-title">SketchUp Plugins Alternative</span><span class="nav-item-desc">Metric walls, stairs, UVs &amp; Tags vs $232/yr suites</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/sketchup-uv-texture-alignment-alternative/"><span class="nav-item-body"><span class="nav-item-title">SketchUp UV Align Alternative</span><span class="nav-item-desc">1-click wood grain, plank scale &amp; nested Group UVs</span></span></a><a class="nav-item nav-item--compact" href="/alternatives/sketchup-scene-tag-manager-alternative/"><span class="nav-item-body"><span class="nav-item-title">SketchUp Scene Tags Alternative</span><span class="nav-item-desc">Live Scene × Tag matrix, duplicate audit &amp; JSON snapshots</span></span></a></div><div class="nav-panel-foot"><span>Migration &amp; comparison guides</span><a href="/#guides">View all guides →</a></div></div></details></nav>
+  <div class="hub-lang-wrap"><select id="hub-lang-select" class="hub-lang-select" aria-label="Language"></select></div>
+</div></header>
+<main class="wrap">
+<section class="hero product">
+  <img src="/assets/privacy-possum-128.png" alt="Lark CleanLinks icon" width="96" height="96">
+  <div>
+    <h1>Lark CleanLinks</h1>
+    <p class="lead">Clean tracking junk from shared links, block commercial trackers, stop hidden ETag supercookies, and prevent silent browser fingerprinting — 100% locally.</p>
+    <p class="cta"><a class="btn primary" href="https://addons.mozilla.org/en-US/firefox/addon/lark-privacy-possum/" rel="noopener">Add to Firefox</a><a class="btn " href="https://microsoftedge.microsoft.com/addons/detail/bmofbinfobacopmgeccoaohkfhchehll" rel="noopener">Get it for Edge</a></p>
+    <p class="alt-install">Live now on Microsoft Edge Add-ons (Firefox Add-ons review in progress). Try our <a href="/tools/url-cleaner/">free Tracking Link &amp; UTM Cleaner</a> or read the <a href="/alternatives/privacy-possum-alternative/">Privacy Possum</a> &amp; <a href="/alternatives/clearurls-alternative/">ClearURLs MV3 migration guides</a>.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Screenshots</h2>
+  <div class="gallery">
+    <figure>
+      <img src="/assets/media/pp-screenshot-1-tracker-shield-1280x800.png" alt="Lark CleanLinks popup dashboard and native MV3 tracker blocking" loading="lazy">
+      <figcaption>Native MV3 tracker &amp; beacon blocking with per-site Pause toggle and live local counters</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/media/pp-screenshot-2-url-param-stripper-1280x800.png" alt="Pre-request URL tracking parameter stripping for fbclid, gclid, and utm_*" loading="lazy">
+      <figcaption>Automatic pre-request URL parameter stripping + built-in offline link cleaner</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/media/pp-screenshot-3-etag-fingerprint-noise-1280x800.png" alt="Third-party ETag supercookie defense and deterministic site-scoped fingerprint noise" loading="lazy">
+      <figcaption>Third-party ETag supercookie defense &amp; site-scoped Canvas/WebGL/Audio noise</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/media/pp-screenshot-4-pro-custom-strict-1280x800.png" alt="Lark CleanLinks Pro custom tracker rules, strict third-party headers, and audit log" loading="lazy">
+      <figcaption>Optional Pro ($5 once): custom tracker domains, strict 3rd-party headers &amp; local audit log</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/media/pp-screenshot-5-privacy-architecture-1280x800.png" alt="100% local Manifest V3 privacy defense architecture across 10 languages" loading="lazy">
+      <figcaption>100% local in your browser across 10 languages with zero remote filter downloads</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <h2>Why everyday users switch to Lark CleanLinks</h2>
+  <div class="grid3">
+    <div><h3>Native Manifest V3 speed</h3><p>Legacy ClearURLs and Privacy Possum stopped working on modern Chrome. Lark CleanLinks runs on native MV3 <code>declarativeNetRequest</code> rules with zero background bloat.</p></div>
+    <div><h3>Strips ETag &amp; URL tracking</h3><p>Removes 33 tracking tags (<code>fbclid</code>, <code>gclid</code>, <code>utm_*</code>, <code>mc_eid</code>, <code>igshid</code>) before navigation and strips third-party <code>ETag</code>/<code>If-None-Match</code> zombie cache headers.</p></div>
+    <div><h3>Falsifies without breaking</h3><p>Adds deterministic site-scoped noise to Canvas, AudioContext, WebGL debug strings, and hardware metrics so websites render cleanly while cross-site fingerprinters fail.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Free vs Pro</h2>
+  <table class="compare">
+    <thead><tr><th>Feature</th><th>Free</th><th>Pro ($5 once)</th></tr></thead>
+    <tbody>
+      <tr><td>Block 40+ commercial tracker domains &amp; <code>&lt;a ping&gt;</code> beacons via MV3</td><td>✓</td><td>✓</td></tr>
+      <tr><td>Strip 33 tracking URL parameters (<code>fbclid</code>, <code>gclid</code>, <code>utm_*</code>, <code>mc_eid</code>)</td><td>✓</td><td>✓</td></tr>
+      <tr><td>Strip third-party ETag / If-None-Match supercookies &amp; ping Referers</td><td>✓</td><td>✓</td></tr>
+      <tr><td>Deterministic site-scoped Canvas, AudioContext, WebGL &amp; hardware noise</td><td>✓</td><td>✓</td></tr>
+      <tr><td>Toolbar offline tracking link cleaner &amp; 1-click Per-Site Pause</td><td>✓</td><td>✓</td></tr>
+      <tr><td>Custom blocked tracker domains &amp; custom URL parameters (dynamic MV3)</td><td>–</td><td>✓</td></tr>
+      <tr><td>Strict Third-Party Header Mode (strip Referer, Cookie &amp; Set-Cookie on 3P)</td><td>–</td><td>✓</td></tr>
+      <tr><td>Ephemeral Per-Session Fingerprint Mode + 150-event local audit log &amp; JSON backup</td><td>–</td><td>✓</td></tr>
+    </tbody>
+  </table>
+  <div class="offer-card">
+    <h3>Pay $5 once. Own Pro forever.</h3>
+    <p>Browser privacy suites routinely charge $4 to $8 every month ($48–$96/year) for custom rules and header controls. Lark CleanLinks Pro is a single <strong>$5 one-time upgrade</strong> with zero recurring subscriptions and zero accounts.</p>
+    <ul class="offer-perks">
+      <li><strong>30-second activation:</strong> paste your Gumroad license key in Settings to unlock custom tracker rules, strict third-party headers, and your local audit log immediately.</li>
+      <li><strong>30-day money-back guarantee:</strong> test Pro in your daily browsing for 30 days. If it doesn't fit your workflow for any reason, reply to your Gumroad receipt or email <a href="mailto:addbotaitoday@gmail.com">addbotaitoday@gmail.com</a> for a full refund.</li>
+    </ul>
+    <p class="cta"><a class="btn primary" href="https://larkandlever.gumroad.com/l/privacy-possum-pro" rel="noopener">Get Pro: $5 one-time</a></p>
+  </div>
+</section>
+
+<section>
+  <h2>Privacy</h2>
+  <p>100% local inside your browser. Zero analytics, zero telemetry, zero remote filter downloads, and zero browsing history or query string collection. Free features make zero network requests; optional Pro license activation only contacts Gumroad when you click Activate. <a href="/privacy-possum/privacy.html">Read the privacy policy</a>.</p>
+</section>
+
+<section>
+  <h2>FAQ</h2>
+  <details><summary>Does fingerprint falsification break sites like online banking or design tools?</summary><p>Canvas noise only perturbs an offscreen copy during fingerprint extraction (<code>toDataURL</code>, <code>toBlob</code>, <code>getImageData</code>), keeping visible graphics crisp. And if any web app needs raw hardware behavior, click <strong>Pause on this site</strong> in the toolbar popup to bypass all four defense layers for that host.</p></details>
+  <details><summary>Does stripping tracking parameters break normal site links or search queries?</summary><p>No. Only known commercial tracking tags (<code>fbclid</code>, <code>gclid</code>, <code>utm_*</code>, etc.) are removed. Functional query parameters like <code>?id=</code>, <code>?q=</code>, <code>?page=</code>, and hash anchors stay intact.</p></details>
+  <details><summary>Does Lark CleanLinks pair well with Lark Cookie Sweep?</summary><p>Yes. Lark CleanLinks blocks commercial trackers, strips tracking URLs/ETags, and shields fingerprints in real time, while <a href="/cookie-sweep/">Lark Cookie Sweep</a> deletes unused first-party and partitioned cookies the moment you close a tab.</p></details>
+  <details><summary>Is Pro a one-time $5 payment, and what is the refund policy?</summary><p>Yes. Core tracker blocking, 33+ URL parameter rules, ETag stripping, and fingerprint noise are free forever. Lark CleanLinks Pro is a $5 one-time purchase with zero monthly fees and a 30-day money-back guarantee via <a href="mailto:addbotaitoday@gmail.com">addbotaitoday@gmail.com</a>.</p></details>
+  <details><summary>Support</summary><p>Email <a href="mailto:addbotaitoday@gmail.com">addbotaitoday@gmail.com</a>.</p></details>
+</section>
+
+<section class="hub-eco-wrap" aria-label="Ecosystem and reviews"><div class="hub-review-bar"><div><h2>Using Lark CleanLinks? Help us with a 10-second ★★★★★ review</h2><p>Independent studio, zero ads, zero telemetry. Your store rating helps others discover local-first software.</p></div><div class="hub-eco-btns"><a class="btn" href="https://addons.mozilla.org/en-US/firefox/addon/lark-privacy-possum/reviews/add/" target="_blank" rel="noopener">★★★★★ Rate on Firefox</a><a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/bmofbinfobacopmgeccoaohkfhchehll" target="_blank" rel="noopener">★★★★★ Rate on Edge</a></div></div><div class="hub-pair-sec"><h2>Pairs Perfectly With — More from Lark &amp; Lever</h2><div class="hub-pair-grid"><a class="hub-pair-card" href="/cookie-sweep/"><div class="hub-pair-head"><strong>Lark Cookie Sweep</strong><span class="hub-pair-badge">Free + Pro</span></div><p>Keep your browser light: clear tracking cookies when tabs close without signing out your open accounts.</p></a><a class="hub-pair-card" href="/paste-guard/"><div class="hub-pair-head"><strong>Lark Paste Guard</strong><span class="hub-pair-badge">Free + Pro</span></div><p>Auto-hide passwords, emails, phone numbers &amp; API keys before pasting into ChatGPT or Claude.</p></a><a class="hub-pair-card" href="/markdown-clipper/"><div class="hub-pair-head"><strong>Lark Markdown Clipper</strong><span class="hub-pair-badge">Free + Pro</span></div><p>Clip any web page, table or selection into clean AI-ready Markdown in 1 click.</p></a></div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+  <span>© 2026 Lark &amp; Lever: Small tools. Real leverage.</span>
+  <span><a href="https://www.youtube.com/channel/UC7HjyVNC0kjAL9OeBEsuv7g" rel="noopener" target="_blank">YouTube</a> · <a href="mailto:addbotaitoday@gmail.com">Contact</a> · <a href="/markdown-clipper/privacy.html">Privacy</a> · <a href="/llms.txt">llms.txt</a></span>
+</div></footer>
+<script src="/assets/hub-i18n.js" defer></script>
+<script src="/assets/nav.js" defer></script>
+</body>
+</html>
