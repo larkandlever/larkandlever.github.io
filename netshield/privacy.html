@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy: Lark NetShield</title>
+<meta name="robots" content="noindex">
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 740px; margin: 40px auto; padding: 0 20px; background: #0b110f; color: #eef5f1; }
+  a { color: #3ecf8e; }
+  code { background: rgba(255,255,255,0.08); padding: 2px 5px; border-radius: 4px; font-size: 0.92em; }
+  h1, h2 { line-height: 1.25; }
+  .top-link { margin-bottom: 24px; font-size: 0.95em; }
+</style>
+</head>
+<body>
+<p class="top-link"><a href="https://larkandlever.com/">← Lark &amp; Lever</a></p>
+<article><h1>Privacy Policy — Lark NetShield</h1>
+<p><strong>Effective Date:</strong> December 2, 2026<br><strong>Publisher:</strong> Lark &amp; Lever (<code>larkandlever@gmail.com</code>)<br><strong>Website:</strong> <a href="https://larkandlever.github.io/netshield/">https://larkandlever.github.io/netshield/</a></p>
+<h2>1. Zero Telemetry &amp; 100% Local Filtering</h2>
+<p>Lark NetShield runs entirely on your Windows machine. Domain matching, allowlist checks, wildcard/regex filtering, query counters, and recent DNS logs remain strictly in local memory and <code>your local Windows user profile folder\LarkNetShield</code>. Lark &amp; Lever operates no cloud analytics, collects no browsing history, and never receives your DNS queries.</p>
+<h2>2. Encrypted DNS-over-HTTPS (DoH) Forwarding</h2>
+<p>Queries that are not blocked locally are forwarded directly from your computer over HTTPS (RFC 8484) to the upstream DNS resolver you select:</p>
+<ul>
+<li><strong>Cloudflare (1.1.1.1):</strong> <code>https://cloudflare-dns.com/dns-query</code></li>
+<li><strong>Quad9 (9.9.9.9):</strong> <code>https://dns.quad9.net/dns-query</code></li>
+<li><strong>Custom Upstream (Pro):</strong> Any RFC 8484 HTTPS endpoint configured by you.</li>
+</ul>
+<h2>3. Optional Pro License Verification</h2>
+<p>If you enter a Pro license key, Lark NetShield sends a one-time HTTPS verification request to Gumroad (<code>https://api.gumroad.com/v2/licenses/verify</code>) containing only the license key and product identifier. No DNS logs or personal browsing data are transmitted.</p>
+<h2>4. Network Adapter Restoration</h2>
+<p>If you enable system-wide Windows DNS binding, Lark NetShield stores a local backup of your previous adapter DNS settings in <code>your local Windows user profile folder\LarkNetShield\dns-backup.json</code> solely to restore your original network settings cleanly when paused or closed.</p>
+<h2>5. Contact</h2>
+<p>Questions or feedback: <code>larkandlever@gmail.com</code></p>
+</article>
+</body>
+</html>
